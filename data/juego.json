@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": 17,
-  "updatedAt": "2026-11-21T01:55:44.000Z",
+  "version": 18,
+  "updatedAt": "2026-12-03T03:45:00.000Z",
   "updatedBy": "CrissyjuanxD",
   "fuente": "QuasoPlugin 26.2",
   "catalogo": ""
@@ -1510,7 +1510,8 @@
    "modelo": "minecraft:statue_pr",
    "custom": true,
    "categoria": "utilidad",
-   "oculto": true
+   "oculto": true,
+   "textura": "assets/uploads/textura-statue-pr-qp.png"
   },
   "amuleto_ultima_esperanza": {
    "material": "echo_shard",
@@ -6633,6 +6634,6119 @@
    "custom": true,
    "categoria": "warden",
    "textura": "assets/uploads/textura-mazo-warden-mwjz4y901n5.png"
+  },
+  "lingote_reforzado_celestita": {
+   "material": "copper_ingot",
+   "nombre": "§x§8§F§D§3§F§FLingote Reforzado de Celestita",
+   "lore": [
+    "§78 Lingotes de Celestita y un",
+    "§7bloque de oro en la mesa de crafteo.",
+    "§7Va en la Plantilla, la Placa, las",
+    "§7herramientas y los ítems de poder",
+    "§7de Celestita."
+   ],
+   "rareza": "epic",
+   "modelo": "minecraft:lingote_reforzado_celestita",
+   "custom": true,
+   "textura": "assets/uploads/textura-lingote-reforzado-celestita-qp.png"
+  },
+  "escama_dragon": {
+   "material": "prismarine_shard",
+   "nombre": "§x§B§4§4§B§E§1Escama del Dragón",
+   "lore": [
+    "§7Solo la suelta el Ender Dragon:",
+    "§72 a cada uno que lo derrota.",
+    "§7Va en la Plantilla y en la",
+    "§7Placa de Celestita."
+   ],
+   "rareza": "epic",
+   "modelo": "minecraft:escama_dragon",
+   "custom": true,
+   "textura": "assets/uploads/textura-escama-dragon-qp.png"
+  },
+  "fragmento_purpur": {
+   "material": "popped_chorus_fruit",
+   "nombre": "§x§C§7§7§D§F§FFragmento de Púrpur",
+   "lore": [
+    "§7Solo sale en las End Cities: lo",
+    "§7sueltan los Shulkers Celestes",
+    "§7y el Centinela del End.",
+    "§7Va en la Plantilla y en la",
+    "§7Placa de Celestita."
+   ],
+   "rareza": "epic",
+   "modelo": "minecraft:fragmento_purpur",
+   "custom": true,
+   "textura": "assets/uploads/textura-fragmento-purpur-qp.png"
+  },
+  "placa_celestita": {
+   "material": "netherite_scrap",
+   "nombre": "§x§8§F§D§3§F§FPlaca de Celestita",
+   "lore": [
+    "§7En la mesa de herrería, con la",
+    "§7Plantilla de Celestita y una pieza",
+    "§7de la armadura de Warden, hace la",
+    "§7pieza de Celestita."
+   ],
+   "rareza": "epic",
+   "modelo": "minecraft:placa_celestita",
+   "custom": true,
+   "textura": "assets/uploads/textura-placa-celestita-qp.png"
+  },
+  "casco_celestita": {
+   "material": "netherite_helmet",
+   "nombre": "§x§8§F§D§3§F§F§lCasco de Celestita",
+   "lore": [
+    "",
+    "§x§6§B§9§E§B§FCristal del End forjado sobre",
+    "§x§6§B§9§E§B§Fel hueso del Warden: la última",
+    "§x§6§B§9§E§B§Farmadura, la del Rey Ender.",
+    "",
+    "§7Al equiparla:",
+    " §x§8§F§D§3§F§F◆ §x§C§1§E§7§F§F5 de armadura y 4 de dureza",
+    " §x§8§F§D§3§F§F❤ §x§C§1§E§7§F§F+2 corazones",
+    " §x§8§F§D§3§F§F✚ §x§C§1§E§7§F§F85% de no gastarse",
+    " §x§8§F§D§3§F§F✚ §x§C§1§E§7§F§FEl doble de durabilidad que Netherite",
+    " §x§8§F§D§3§F§F⚓ §x§C§1§E§7§F§F10% menos empuje",
+    "",
+    "§7Netherite§8 » §7Floral§8 » §7Sin Energía§8 » §7Warden§8 » §x§8§F§D§3§F§F§lCelestita"
+   ],
+   "rareza": "epic",
+   "ocultar": [
+    "atributos"
+   ],
+   "atributos": [
+    {
+     "atributo": "armor",
+     "valor": 5.0,
+     "operacion": "ADD_NUMBER",
+     "ranura": "head"
+    },
+    {
+     "atributo": "armor_toughness",
+     "valor": 4.0,
+     "operacion": "ADD_NUMBER",
+     "ranura": "head"
+    },
+    {
+     "atributo": "knockback_resistance",
+     "valor": 0.1,
+     "operacion": "ADD_NUMBER",
+     "ranura": "head"
+    },
+    {
+     "atributo": "max_health",
+     "valor": 4.0,
+     "operacion": "ADD_NUMBER",
+     "ranura": "head"
+    }
+   ],
+   "modelo": "minecraft:casco_celestita",
+   "custom": true,
+   "textura": "assets/uploads/textura-casco-celestita-qp.png"
+  },
+  "peto_celestita": {
+   "material": "netherite_chestplate",
+   "nombre": "§x§8§F§D§3§F§F§lPeto de Celestita",
+   "lore": [
+    "",
+    "§x§6§B§9§E§B§FCristal del End forjado sobre",
+    "§x§6§B§9§E§B§Fel hueso del Warden: la última",
+    "§x§6§B§9§E§B§Farmadura, la del Rey Ender.",
+    "",
+    "§7Al equiparla:",
+    " §x§8§F§D§3§F§F◆ §x§C§1§E§7§F§F10 de armadura y 4 de dureza",
+    " §x§8§F§D§3§F§F❤ §x§C§1§E§7§F§F+2 corazones",
+    " §x§8§F§D§3§F§F✚ §x§C§1§E§7§F§F85% de no gastarse",
+    " §x§8§F§D§3§F§F✚ §x§C§1§E§7§F§FEl doble de durabilidad que Netherite",
+    " §x§8§F§D§3§F§F⚓ §x§C§1§E§7§F§F10% menos empuje",
+    "",
+    "§7Netherite§8 » §7Floral§8 » §7Sin Energía§8 » §7Warden§8 » §x§8§F§D§3§F§F§lCelestita"
+   ],
+   "rareza": "epic",
+   "ocultar": [
+    "atributos"
+   ],
+   "atributos": [
+    {
+     "atributo": "armor",
+     "valor": 10.0,
+     "operacion": "ADD_NUMBER",
+     "ranura": "chest"
+    },
+    {
+     "atributo": "armor_toughness",
+     "valor": 4.0,
+     "operacion": "ADD_NUMBER",
+     "ranura": "chest"
+    },
+    {
+     "atributo": "knockback_resistance",
+     "valor": 0.1,
+     "operacion": "ADD_NUMBER",
+     "ranura": "chest"
+    },
+    {
+     "atributo": "max_health",
+     "valor": 4.0,
+     "operacion": "ADD_NUMBER",
+     "ranura": "chest"
+    }
+   ],
+   "modelo": "minecraft:peto_celestita",
+   "custom": true,
+   "textura": "assets/uploads/textura-peto-celestita-qp.png"
+  },
+  "pantalon_celestita": {
+   "material": "netherite_leggings",
+   "nombre": "§x§8§F§D§3§F§F§lPantalón de Celestita",
+   "lore": [
+    "",
+    "§x§6§B§9§E§B§FCristal del End forjado sobre",
+    "§x§6§B§9§E§B§Fel hueso del Warden: la última",
+    "§x§6§B§9§E§B§Farmadura, la del Rey Ender.",
+    "",
+    "§7Al equiparla:",
+    " §x§8§F§D§3§F§F◆ §x§C§1§E§7§F§F8 de armadura y 4 de dureza",
+    " §x§8§F§D§3§F§F❤ §x§C§1§E§7§F§F+2 corazones",
+    " §x§8§F§D§3§F§F✚ §x§C§1§E§7§F§F85% de no gastarse",
+    " §x§8§F§D§3§F§F✚ §x§C§1§E§7§F§FEl doble de durabilidad que Netherite",
+    " §x§8§F§D§3§F§F⚓ §x§C§1§E§7§F§F10% menos empuje",
+    "",
+    "§7Netherite§8 » §7Floral§8 » §7Sin Energía§8 » §7Warden§8 » §x§8§F§D§3§F§F§lCelestita"
+   ],
+   "rareza": "epic",
+   "ocultar": [
+    "atributos"
+   ],
+   "atributos": [
+    {
+     "atributo": "armor",
+     "valor": 8.0,
+     "operacion": "ADD_NUMBER",
+     "ranura": "legs"
+    },
+    {
+     "atributo": "armor_toughness",
+     "valor": 4.0,
+     "operacion": "ADD_NUMBER",
+     "ranura": "legs"
+    },
+    {
+     "atributo": "knockback_resistance",
+     "valor": 0.1,
+     "operacion": "ADD_NUMBER",
+     "ranura": "legs"
+    },
+    {
+     "atributo": "max_health",
+     "valor": 4.0,
+     "operacion": "ADD_NUMBER",
+     "ranura": "legs"
+    }
+   ],
+   "modelo": "minecraft:pantalon_celestita",
+   "custom": true,
+   "textura": "assets/uploads/textura-pantalon-celestita-qp.png"
+  },
+  "botas_celestita": {
+   "material": "netherite_boots",
+   "nombre": "§x§8§F§D§3§F§F§lBotas de Celestita",
+   "lore": [
+    "",
+    "§x§6§B§9§E§B§FCristal del End forjado sobre",
+    "§x§6§B§9§E§B§Fel hueso del Warden: la última",
+    "§x§6§B§9§E§B§Farmadura, la del Rey Ender.",
+    "",
+    "§7Al equiparla:",
+    " §x§8§F§D§3§F§F◆ §x§C§1§E§7§F§F5 de armadura y 4 de dureza",
+    " §x§8§F§D§3§F§F❤ §x§C§1§E§7§F§F+2 corazones",
+    " §x§8§F§D§3§F§F✚ §x§C§1§E§7§F§F85% de no gastarse",
+    " §x§8§F§D§3§F§F✚ §x§C§1§E§7§F§FEl doble de durabilidad que Netherite",
+    " §x§8§F§D§3§F§F⚓ §x§C§1§E§7§F§F10% menos empuje",
+    "",
+    "§7Netherite§8 » §7Floral§8 » §7Sin Energía§8 » §7Warden§8 » §x§8§F§D§3§F§F§lCelestita"
+   ],
+   "rareza": "epic",
+   "ocultar": [
+    "atributos"
+   ],
+   "atributos": [
+    {
+     "atributo": "armor",
+     "valor": 5.0,
+     "operacion": "ADD_NUMBER",
+     "ranura": "feet"
+    },
+    {
+     "atributo": "armor_toughness",
+     "valor": 4.0,
+     "operacion": "ADD_NUMBER",
+     "ranura": "feet"
+    },
+    {
+     "atributo": "knockback_resistance",
+     "valor": 0.1,
+     "operacion": "ADD_NUMBER",
+     "ranura": "feet"
+    },
+    {
+     "atributo": "max_health",
+     "valor": 4.0,
+     "operacion": "ADD_NUMBER",
+     "ranura": "feet"
+    }
+   ],
+   "modelo": "minecraft:botas_celestita",
+   "custom": true,
+   "textura": "assets/uploads/textura-botas-celestita-qp.png"
+  },
+  "peto_celestita_alado": {
+   "material": "netherite_chestplate",
+   "nombre": "§x§8§F§D§3§F§F§lPeto de Celestita Alado",
+   "lore": [
+    "",
+    "§x§6§B§9§E§B§FCristal del End forjado sobre",
+    "§x§6§B§9§E§B§Fel hueso del Warden: la última",
+    "§x§6§B§9§E§B§Farmadura, la del Rey Ender.",
+    "",
+    "§7Al equiparla:",
+    " §x§8§F§D§3§F§F◆ §x§C§1§E§7§F§F10 de armadura y 4 de dureza",
+    " §x§8§F§D§3§F§F❤ §x§C§1§E§7§F§F+2 corazones",
+    " §x§8§F§D§3§F§F✚ §x§C§1§E§7§F§F85% de no gastarse",
+    " §x§8§F§D§3§F§F✚ §x§C§1§E§7§F§FEl doble de durabilidad que Netherite",
+    " §x§8§F§D§3§F§F⚓ §x§C§1§E§7§F§F10% menos empuje",
+    " §x§8§F§D§3§F§F✈ §x§C§1§E§7§F§FPlanea como unas Elytras",
+    "",
+    "§7Netherite§8 » §7Floral§8 » §7Sin Energía§8 » §7Warden§8 » §x§8§F§D§3§F§F§lCelestita"
+   ],
+   "rareza": "epic",
+   "ocultar": [
+    "atributos"
+   ],
+   "atributos": [
+    {
+     "atributo": "armor",
+     "valor": 10.0,
+     "operacion": "ADD_NUMBER",
+     "ranura": "chest"
+    },
+    {
+     "atributo": "armor_toughness",
+     "valor": 4.0,
+     "operacion": "ADD_NUMBER",
+     "ranura": "chest"
+    },
+    {
+     "atributo": "knockback_resistance",
+     "valor": 0.1,
+     "operacion": "ADD_NUMBER",
+     "ranura": "chest"
+    },
+    {
+     "atributo": "max_health",
+     "valor": 4.0,
+     "operacion": "ADD_NUMBER",
+     "ranura": "chest"
+    }
+   ],
+   "planeador": true,
+   "modelo": "minecraft:peto_celestita_alado",
+   "custom": true,
+   "textura": "assets/uploads/textura-peto-celestita-alado-qp.png"
+  },
+  "botas_celestita_escaladoras": {
+   "material": "netherite_boots",
+   "nombre": "§x§8§F§D§3§F§F§lBotas de Celestita Escaladoras",
+   "lore": [
+    "",
+    "§x§6§B§9§E§B§FCristal del End forjado sobre",
+    "§x§6§B§9§E§B§Fel hueso del Warden: la última",
+    "§x§6§B§9§E§B§Farmadura, la del Rey Ender.",
+    "",
+    "§7Al equiparla:",
+    " §x§8§F§D§3§F§F◆ §x§C§1§E§7§F§F5 de armadura y 4 de dureza",
+    " §x§8§F§D§3§F§F❤ §x§C§1§E§7§F§F+2 corazones",
+    " §x§8§F§D§3§F§F✚ §x§C§1§E§7§F§F85% de no gastarse",
+    " §x§8§F§D§3§F§F✚ §x§C§1§E§7§F§FEl doble de durabilidad que Netherite",
+    " §x§8§F§D§3§F§F⚓ §x§C§1§E§7§F§F10% menos empuje",
+    " §x§8§F§D§3§F§F⇈ §x§C§1§E§7§F§FSe pega a las paredes",
+    " §x§8§F§D§3§F§F⇈ §x§C§1§E§7§F§FTrepa mirando la pared",
+    " §x§8§F§D§3§F§F⇈ §x§C§1§E§7§F§FSalta de pared en pared",
+    "",
+    "§7Netherite§8 » §7Floral§8 » §7Sin Energía§8 » §7Warden§8 » §x§8§F§D§3§F§F§lCelestita",
+    "§7Botas escaladoras: §x§5§F§D§1§6§Aactivadas§8 (agachado + click derecho)"
+   ],
+   "rareza": "epic",
+   "ocultar": [
+    "atributos"
+   ],
+   "atributos": [
+    {
+     "atributo": "armor",
+     "valor": 5.0,
+     "operacion": "ADD_NUMBER",
+     "ranura": "feet"
+    },
+    {
+     "atributo": "armor_toughness",
+     "valor": 4.0,
+     "operacion": "ADD_NUMBER",
+     "ranura": "feet"
+    },
+    {
+     "atributo": "knockback_resistance",
+     "valor": 0.1,
+     "operacion": "ADD_NUMBER",
+     "ranura": "feet"
+    },
+    {
+     "atributo": "max_health",
+     "valor": 4.0,
+     "operacion": "ADD_NUMBER",
+     "ranura": "feet"
+    }
+   ],
+   "modelo": "minecraft:botas_celestita_escaladoras",
+   "custom": true,
+   "textura": "assets/uploads/textura-botas-celestita-escaladoras-qp.png"
+  },
+  "mueble_silla_roble": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASilla de Roble",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_silla_roble",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-silla-roble-qp.png"
+  },
+  "mueble_silla_comedor_blanco": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASilla de Comedor Blanco",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_silla_comedor",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-silla-comedor-qp.png"
+  },
+  "mueble_silla_comedor_naranja": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASilla de Comedor Naranja",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_silla_comedor",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-silla-comedor-qp.png"
+  },
+  "mueble_silla_comedor_magenta": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASilla de Comedor Magenta",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_silla_comedor",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-silla-comedor-qp.png"
+  },
+  "mueble_silla_comedor_azul_claro": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASilla de Comedor Azul Claro",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_silla_comedor",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-silla-comedor-qp.png"
+  },
+  "mueble_silla_comedor_amarillo": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASilla de Comedor Amarillo",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_silla_comedor",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-silla-comedor-qp.png"
+  },
+  "mueble_silla_comedor_lima": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASilla de Comedor Lima",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_silla_comedor",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-silla-comedor-qp.png"
+  },
+  "mueble_silla_comedor_rosado": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASilla de Comedor Rosado",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_silla_comedor",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-silla-comedor-qp.png"
+  },
+  "mueble_silla_comedor_gris": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASilla de Comedor Gris",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_silla_comedor",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-silla-comedor-qp.png"
+  },
+  "mueble_silla_comedor_gris_claro": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASilla de Comedor Gris Claro",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_silla_comedor",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-silla-comedor-qp.png"
+  },
+  "mueble_silla_comedor_cian": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASilla de Comedor Cian",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_silla_comedor",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-silla-comedor-qp.png"
+  },
+  "mueble_silla_comedor_morado": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASilla de Comedor Morado",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_silla_comedor",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-silla-comedor-qp.png"
+  },
+  "mueble_silla_comedor_azul": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASilla de Comedor Azul",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_silla_comedor",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-silla-comedor-qp.png"
+  },
+  "mueble_silla_comedor_marron": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASilla de Comedor Marrón",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_silla_comedor",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-silla-comedor-qp.png"
+  },
+  "mueble_silla_comedor_verde": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASilla de Comedor Verde",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_silla_comedor",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-silla-comedor-qp.png"
+  },
+  "mueble_silla_comedor_rojo": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASilla de Comedor Rojo",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_silla_comedor",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-silla-comedor-qp.png"
+  },
+  "mueble_silla_comedor_negro": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASilla de Comedor Negro",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_silla_comedor",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-silla-comedor-qp.png"
+  },
+  "mueble_silla_oficina": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASilla de Oficina",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_silla_oficina",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-silla-oficina-qp.png"
+  },
+  "mueble_taburete_blanco": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ATaburete Alto Blanco",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_taburete",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-taburete-qp.png"
+  },
+  "mueble_taburete_naranja": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ATaburete Alto Naranja",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_taburete",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-taburete-qp.png"
+  },
+  "mueble_taburete_magenta": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ATaburete Alto Magenta",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_taburete",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-taburete-qp.png"
+  },
+  "mueble_taburete_azul_claro": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ATaburete Alto Azul Claro",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_taburete",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-taburete-qp.png"
+  },
+  "mueble_taburete_amarillo": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ATaburete Alto Amarillo",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_taburete",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-taburete-qp.png"
+  },
+  "mueble_taburete_lima": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ATaburete Alto Lima",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_taburete",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-taburete-qp.png"
+  },
+  "mueble_taburete_rosado": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ATaburete Alto Rosado",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_taburete",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-taburete-qp.png"
+  },
+  "mueble_taburete_gris": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ATaburete Alto Gris",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_taburete",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-taburete-qp.png"
+  },
+  "mueble_taburete_gris_claro": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ATaburete Alto Gris Claro",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_taburete",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-taburete-qp.png"
+  },
+  "mueble_taburete_cian": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ATaburete Alto Cian",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_taburete",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-taburete-qp.png"
+  },
+  "mueble_taburete_morado": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ATaburete Alto Morado",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_taburete",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-taburete-qp.png"
+  },
+  "mueble_taburete_azul": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ATaburete Alto Azul",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_taburete",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-taburete-qp.png"
+  },
+  "mueble_taburete_marron": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ATaburete Alto Marrón",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_taburete",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-taburete-qp.png"
+  },
+  "mueble_taburete_verde": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ATaburete Alto Verde",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_taburete",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-taburete-qp.png"
+  },
+  "mueble_taburete_rojo": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ATaburete Alto Rojo",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_taburete",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-taburete-qp.png"
+  },
+  "mueble_taburete_negro": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ATaburete Alto Negro",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_taburete",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-taburete-qp.png"
+  },
+  "mueble_banco": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ABanco de Madera",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_banco",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-banco-qp.png"
+  },
+  "mueble_sillon_blanco": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASillón Blanco",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sillon",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sillon-qp.png"
+  },
+  "mueble_sillon_naranja": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASillón Naranja",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sillon",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sillon-qp.png"
+  },
+  "mueble_sillon_magenta": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASillón Magenta",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sillon",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sillon-qp.png"
+  },
+  "mueble_sillon_azul_claro": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASillón Azul Claro",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sillon",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sillon-qp.png"
+  },
+  "mueble_sillon_amarillo": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASillón Amarillo",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sillon",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sillon-qp.png"
+  },
+  "mueble_sillon_lima": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASillón Lima",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sillon",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sillon-qp.png"
+  },
+  "mueble_sillon_rosado": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASillón Rosado",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sillon",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sillon-qp.png"
+  },
+  "mueble_sillon_gris": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASillón Gris",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sillon",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sillon-qp.png"
+  },
+  "mueble_sillon_gris_claro": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASillón Gris Claro",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sillon",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sillon-qp.png"
+  },
+  "mueble_sillon_cian": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASillón Cian",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sillon",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sillon-qp.png"
+  },
+  "mueble_sillon_morado": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASillón Morado",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sillon",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sillon-qp.png"
+  },
+  "mueble_sillon_azul": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASillón Azul",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sillon",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sillon-qp.png"
+  },
+  "mueble_sillon_marron": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASillón Marrón",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sillon",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sillon-qp.png"
+  },
+  "mueble_sillon_verde": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASillón Verde",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sillon",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sillon-qp.png"
+  },
+  "mueble_sillon_rojo": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASillón Rojo",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sillon",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sillon-qp.png"
+  },
+  "mueble_sillon_negro": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASillón Negro",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sillon",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sillon-qp.png"
+  },
+  "mueble_sofa_blanco": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá Blanco",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-qp.png"
+  },
+  "mueble_sofa_naranja": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá Naranja",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-qp.png"
+  },
+  "mueble_sofa_magenta": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá Magenta",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-qp.png"
+  },
+  "mueble_sofa_azul_claro": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá Azul Claro",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-qp.png"
+  },
+  "mueble_sofa_amarillo": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá Amarillo",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-qp.png"
+  },
+  "mueble_sofa_lima": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá Lima",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-qp.png"
+  },
+  "mueble_sofa_rosado": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá Rosado",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-qp.png"
+  },
+  "mueble_sofa_gris": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá Gris",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-qp.png"
+  },
+  "mueble_sofa_gris_claro": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá Gris Claro",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-qp.png"
+  },
+  "mueble_sofa_cian": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá Cian",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-qp.png"
+  },
+  "mueble_sofa_morado": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá Morado",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-qp.png"
+  },
+  "mueble_sofa_azul": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá Azul",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-qp.png"
+  },
+  "mueble_sofa_marron": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá Marrón",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-qp.png"
+  },
+  "mueble_sofa_verde": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá Verde",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-qp.png"
+  },
+  "mueble_sofa_rojo": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá Rojo",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-qp.png"
+  },
+  "mueble_sofa_negro": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá Negro",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-qp.png"
+  },
+  "mueble_puff_blanco": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§APuf Blanco",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_puff",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-puff-qp.png"
+  },
+  "mueble_puff_naranja": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§APuf Naranja",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_puff",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-puff-qp.png"
+  },
+  "mueble_puff_magenta": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§APuf Magenta",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_puff",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-puff-qp.png"
+  },
+  "mueble_puff_azul_claro": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§APuf Azul Claro",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_puff",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-puff-qp.png"
+  },
+  "mueble_puff_amarillo": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§APuf Amarillo",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_puff",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-puff-qp.png"
+  },
+  "mueble_puff_lima": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§APuf Lima",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_puff",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-puff-qp.png"
+  },
+  "mueble_puff_rosado": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§APuf Rosado",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_puff",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-puff-qp.png"
+  },
+  "mueble_puff_gris": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§APuf Gris",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_puff",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-puff-qp.png"
+  },
+  "mueble_puff_gris_claro": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§APuf Gris Claro",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_puff",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-puff-qp.png"
+  },
+  "mueble_puff_cian": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§APuf Cian",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_puff",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-puff-qp.png"
+  },
+  "mueble_puff_morado": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§APuf Morado",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_puff",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-puff-qp.png"
+  },
+  "mueble_puff_azul": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§APuf Azul",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_puff",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-puff-qp.png"
+  },
+  "mueble_puff_marron": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§APuf Marrón",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_puff",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-puff-qp.png"
+  },
+  "mueble_puff_verde": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§APuf Verde",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_puff",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-puff-qp.png"
+  },
+  "mueble_puff_rojo": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§APuf Rojo",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_puff",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-puff-qp.png"
+  },
+  "mueble_puff_negro": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§APuf Negro",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_puff",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-puff-qp.png"
+  },
+  "mueble_mecedora": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§AMecedora",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_mecedora",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-mecedora-qp.png"
+  },
+  "mueble_cojin_blanco": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ACojín Blanco",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_cojin",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-cojin-qp.png"
+  },
+  "mueble_cojin_naranja": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ACojín Naranja",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_cojin",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-cojin-qp.png"
+  },
+  "mueble_cojin_magenta": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ACojín Magenta",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_cojin",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-cojin-qp.png"
+  },
+  "mueble_cojin_azul_claro": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ACojín Azul Claro",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_cojin",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-cojin-qp.png"
+  },
+  "mueble_cojin_amarillo": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ACojín Amarillo",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_cojin",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-cojin-qp.png"
+  },
+  "mueble_cojin_lima": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ACojín Lima",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_cojin",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-cojin-qp.png"
+  },
+  "mueble_cojin_rosado": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ACojín Rosado",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_cojin",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-cojin-qp.png"
+  },
+  "mueble_cojin_gris": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ACojín Gris",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_cojin",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-cojin-qp.png"
+  },
+  "mueble_cojin_gris_claro": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ACojín Gris Claro",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_cojin",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-cojin-qp.png"
+  },
+  "mueble_cojin_cian": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ACojín Cian",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_cojin",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-cojin-qp.png"
+  },
+  "mueble_cojin_morado": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ACojín Morado",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_cojin",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-cojin-qp.png"
+  },
+  "mueble_cojin_azul": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ACojín Azul",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_cojin",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-cojin-qp.png"
+  },
+  "mueble_cojin_marron": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ACojín Marrón",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_cojin",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-cojin-qp.png"
+  },
+  "mueble_cojin_verde": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ACojín Verde",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_cojin",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-cojin-qp.png"
+  },
+  "mueble_cojin_rojo": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ACojín Rojo",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_cojin",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-cojin-qp.png"
+  },
+  "mueble_cojin_negro": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ACojín Negro",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_cojin",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-cojin-qp.png"
+  },
+  "mueble_inodoro": {
+   "material": "paper",
+   "nombre": "§x§A§9§E§1§F§0Inodoro",
+   "lore": [
+    "§8Baño · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_inodoro",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-inodoro-qp.png"
+  },
+  "mueble_mesa_roble": {
+   "material": "paper",
+   "nombre": "§x§D§9§A§0§6§6Mesa de Roble",
+   "lore": [
+    "§8Mesa · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Se pueden poner cosas encima",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_mesa_roble",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-mesa-roble-qp.png"
+  },
+  "mueble_mesa_comedor": {
+   "material": "paper",
+   "nombre": "§x§D§9§A§0§6§6Mesa de Comedor",
+   "lore": [
+    "§8Mesa · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Se pueden poner cosas encima",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_mesa_comedor",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-mesa-comedor-qp.png"
+  },
+  "mueble_mesa_centro": {
+   "material": "paper",
+   "nombre": "§x§D§9§A§0§6§6Mesa de Centro",
+   "lore": [
+    "§8Mesa · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Se pueden poner cosas encima",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_mesa_centro",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-mesa-centro-qp.png"
+  },
+  "mueble_mesita_noche": {
+   "material": "paper",
+   "nombre": "§x§D§9§A§0§6§6Mesita de Noche",
+   "lore": [
+    "§8Mesa · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Se pueden poner cosas encima",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_mesita_noche",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-mesita-noche-qp.png"
+  },
+  "mueble_escritorio": {
+   "material": "paper",
+   "nombre": "§x§D§9§A§0§6§6Escritorio",
+   "lore": [
+    "§8Mesa · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Se pueden poner cosas encima",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_escritorio",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-escritorio-qp.png"
+  },
+  "mueble_barra_cocina": {
+   "material": "paper",
+   "nombre": "§x§B§F§E§3§C§0Mueble de Cocina",
+   "lore": [
+    "§8Cocina · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Se pueden poner cosas encima",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_barra_cocina",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-barra-cocina-qp.png"
+  },
+  "mueble_estanteria": {
+   "material": "paper",
+   "nombre": "§x§C§9§8§E§5§AEstantería con Libros",
+   "lore": [
+    "§8Mueble · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_estanteria",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-estanteria-qp.png"
+  },
+  "mueble_armario": {
+   "material": "paper",
+   "nombre": "§x§C§9§8§E§5§AArmario",
+   "lore": [
+    "§8Mueble · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_armario",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-armario-qp.png"
+  },
+  "mueble_comoda": {
+   "material": "paper",
+   "nombre": "§x§C§9§8§E§5§ACómoda",
+   "lore": [
+    "§8Mueble · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Se pueden poner cosas encima",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_comoda",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-comoda-qp.png"
+  },
+  "mueble_estante_pared": {
+   "material": "paper",
+   "nombre": "§x§C§9§8§E§5§ARepisa de Pared",
+   "lore": [
+    "§8Mueble · Mueble",
+    "",
+    "§7Click derecho en una pared para colgarlo",
+    "§7Se pueden poner cosas encima",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_estante_pared",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-estante-pared-qp.png"
+  },
+  "mueble_lampara_pie": {
+   "material": "paper",
+   "nombre": "§x§F§F§E§0§8§ALámpara de Pie",
+   "lore": [
+    "§8Luz · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§x§F§F§E§0§8§ADa luz (nivel 15)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_lampara_pie_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-lampara-pie-qp.png"
+  },
+  "mueble_lampara_mesa": {
+   "material": "paper",
+   "nombre": "§x§F§F§E§0§8§ALámpara de Mesa",
+   "lore": [
+    "§8Luz · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§x§F§F§E§0§8§ADa luz (nivel 13)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_lampara_mesa_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-lampara-mesa-qp.png"
+  },
+  "mueble_lampara_techo": {
+   "material": "paper",
+   "nombre": "§x§F§F§E§0§8§ALámpara de Techo",
+   "lore": [
+    "§8Luz · Mueble",
+    "",
+    "§7Click derecho en el techo para colgarlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§x§F§F§E§0§8§ADa luz (nivel 15)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_lampara_techo_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-lampara-techo-qp.png"
+  },
+  "mueble_candelabro": {
+   "material": "paper",
+   "nombre": "§x§F§F§E§0§8§ACandelabro",
+   "lore": [
+    "§8Luz · Mueble",
+    "",
+    "§7Click derecho en el techo para colgarlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§x§F§F§E§0§8§ADa luz (nivel 15)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_candelabro_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-candelabro-qp.png"
+  },
+  "mueble_aplique": {
+   "material": "paper",
+   "nombre": "§x§F§F§E§0§8§AAplique de Pared",
+   "lore": [
+    "§8Luz · Mueble",
+    "",
+    "§7Click derecho en una pared para colgarlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§x§F§F§E§0§8§ADa luz (nivel 13)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_aplique_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-aplique-qp.png"
+  },
+  "mueble_velas": {
+   "material": "paper",
+   "nombre": "§x§F§F§E§0§8§AVelas",
+   "lore": [
+    "§8Luz · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§x§F§F§E§0§8§ADa luz (nivel 10)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_velas_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-velas-qp.png"
+  },
+  "mueble_lampara_lava": {
+   "material": "paper",
+   "nombre": "§x§F§F§E§0§8§ALámpara de Lava",
+   "lore": [
+    "§8Luz · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§x§F§F§E§0§8§ADa luz (nivel 11)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_lampara_lava",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-lampara-lava-qp.png"
+  },
+  "mueble_televisor": {
+   "material": "paper",
+   "nombre": "§x§8§F§D§3§F§FTelevisor",
+   "lore": [
+    "§8Electrónica · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_televisor_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-televisor-qp.png"
+  },
+  "mueble_televisor_pared": {
+   "material": "paper",
+   "nombre": "§x§8§F§D§3§F§FTelevisor de Pared",
+   "lore": [
+    "§8Electrónica · Mueble",
+    "",
+    "§7Click derecho en una pared para colgarlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_televisor_pared_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-televisor-pared-qp.png"
+  },
+  "mueble_tele_retro": {
+   "material": "paper",
+   "nombre": "§x§8§F§D§3§F§FTelevisor Antiguo",
+   "lore": [
+    "§8Electrónica · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_tele_retro_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-tele-retro-qp.png"
+  },
+  "mueble_computadora": {
+   "material": "paper",
+   "nombre": "§x§8§F§D§3§F§FComputadora",
+   "lore": [
+    "§8Electrónica · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_computadora_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-computadora-qp.png"
+  },
+  "mueble_laptop": {
+   "material": "paper",
+   "nombre": "§x§8§F§D§3§F§FLaptop",
+   "lore": [
+    "§8Electrónica · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_laptop_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-laptop-qp.png"
+  },
+  "mueble_radio": {
+   "material": "paper",
+   "nombre": "§x§8§F§D§3§F§FRadio",
+   "lore": [
+    "§8Electrónica · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_radio",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-radio-qp.png"
+  },
+  "mueble_parlante": {
+   "material": "paper",
+   "nombre": "§x§8§F§D§3§F§FParlante",
+   "lore": [
+    "§8Electrónica · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_parlante",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-parlante-qp.png"
+  },
+  "mueble_ventilador": {
+   "material": "paper",
+   "nombre": "§x§8§F§D§3§F§FVentilador",
+   "lore": [
+    "§8Electrónica · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_ventilador",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-ventilador-qp.png"
+  },
+  "mueble_microondas": {
+   "material": "paper",
+   "nombre": "§x§B§F§E§3§C§0Microondas",
+   "lore": [
+    "§8Cocina · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_microondas",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-microondas-qp.png"
+  },
+  "mueble_refrigeradora": {
+   "material": "paper",
+   "nombre": "§x§B§F§E§3§C§0Refrigeradora",
+   "lore": [
+    "§8Cocina · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Se pueden poner cosas encima",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_refrigeradora",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-refrigeradora-qp.png"
+  },
+  "mueble_cocina": {
+   "material": "paper",
+   "nombre": "§x§B§F§E§3§C§0Cocina",
+   "lore": [
+    "§8Cocina · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§7Se pueden poner cosas encima",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_cocina_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-cocina-qp.png"
+  },
+  "mueble_fregadero": {
+   "material": "paper",
+   "nombre": "§x§B§F§E§3§C§0Lavadero de Cocina",
+   "lore": [
+    "§8Cocina · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_fregadero",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-fregadero-qp.png"
+  },
+  "mueble_lavadora": {
+   "material": "paper",
+   "nombre": "§x§B§F§E§3§C§0Lavadora",
+   "lore": [
+    "§8Cocina · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Se pueden poner cosas encima",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_lavadora",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-lavadora-qp.png"
+  },
+  "mueble_lavamanos": {
+   "material": "paper",
+   "nombre": "§x§A§9§E§1§F§0Lavamanos",
+   "lore": [
+    "§8Baño · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_lavamanos",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-lavamanos-qp.png"
+  },
+  "mueble_tina": {
+   "material": "paper",
+   "nombre": "§x§A§9§E§1§F§0Tina de Baño",
+   "lore": [
+    "§8Baño · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_tina",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-tina-qp.png"
+  },
+  "mueble_jacuzzi": {
+   "material": "paper",
+   "nombre": "§x§A§9§E§1§F§0Jacuzzi",
+   "lore": [
+    "§8Baño · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte (hasta 6)",
+    "§7Sentado adentro, click derecho para prenderlo o apagarlo",
+    "§x§F§F§E§0§8§ADa luz (nivel 7)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_jacuzzi_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-jacuzzi-qp.png"
+  },
+  "mueble_tubo_baile": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8Escenario con Tubo",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§x§F§F§E§0§8§ADa luz (nivel 8)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_tubo_baile_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-tubo-baile-qp.png"
+  },
+  "mueble_planta_maceta": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8Planta en Maceta",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_planta_maceta",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-planta-maceta-qp.png"
+  },
+  "mueble_florero": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8Florero",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_florero",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-florero-qp.png"
+  },
+  "mueble_reloj_pared": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8Reloj de Pared",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en una pared para colgarlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_reloj_pared",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-reloj-pared-qp.png"
+  },
+  "mueble_cuadro": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8Cuadro",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en una pared para colgarlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_cuadro",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-cuadro-qp.png"
+  },
+  "mueble_espejo": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8Espejo",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en una pared para colgarlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_espejo",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-espejo-qp.png"
+  },
+  "mueble_alfombra": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8Alfombra",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Se pueden poner cosas encima",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_alfombra",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-alfombra-qp.png"
+  },
+  "mueble_chimenea": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8Chimenea",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§x§F§F§E§0§8§ADa luz (nivel 15)",
+    "§7Se pueden poner cosas encima",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_chimenea_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-chimenea-qp.png"
+  },
+  "mueble_puerta_automatica": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8Puerta Automática",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_puerta_automatica",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-puerta-automatica-qp.png"
+  },
+  "mueble_sofa_3_blanco": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá de 3 Plazas Blanco",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte (hasta 3)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa_3",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-3-qp.png"
+  },
+  "mueble_sofa_3_naranja": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá de 3 Plazas Naranja",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte (hasta 3)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa_3",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-3-qp.png"
+  },
+  "mueble_sofa_3_magenta": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá de 3 Plazas Magenta",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte (hasta 3)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa_3",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-3-qp.png"
+  },
+  "mueble_sofa_3_azul_claro": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá de 3 Plazas Azul Claro",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte (hasta 3)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa_3",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-3-qp.png"
+  },
+  "mueble_sofa_3_amarillo": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá de 3 Plazas Amarillo",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte (hasta 3)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa_3",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-3-qp.png"
+  },
+  "mueble_sofa_3_lima": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá de 3 Plazas Lima",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte (hasta 3)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa_3",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-3-qp.png"
+  },
+  "mueble_sofa_3_rosado": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá de 3 Plazas Rosado",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte (hasta 3)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa_3",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-3-qp.png"
+  },
+  "mueble_sofa_3_gris": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá de 3 Plazas Gris",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte (hasta 3)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa_3",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-3-qp.png"
+  },
+  "mueble_sofa_3_gris_claro": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá de 3 Plazas Gris Claro",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte (hasta 3)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa_3",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-3-qp.png"
+  },
+  "mueble_sofa_3_cian": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá de 3 Plazas Cian",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte (hasta 3)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa_3",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-3-qp.png"
+  },
+  "mueble_sofa_3_morado": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá de 3 Plazas Morado",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte (hasta 3)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa_3",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-3-qp.png"
+  },
+  "mueble_sofa_3_azul": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá de 3 Plazas Azul",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte (hasta 3)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa_3",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-3-qp.png"
+  },
+  "mueble_sofa_3_marron": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá de 3 Plazas Marrón",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte (hasta 3)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa_3",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-3-qp.png"
+  },
+  "mueble_sofa_3_verde": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá de 3 Plazas Verde",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte (hasta 3)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa_3",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-3-qp.png"
+  },
+  "mueble_sofa_3_rojo": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá de 3 Plazas Rojo",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte (hasta 3)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa_3",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-3-qp.png"
+  },
+  "mueble_sofa_3_negro": {
+   "material": "paper",
+   "nombre": "§x§E§8§B§9§8§ASofá de 3 Plazas Negro",
+   "lore": [
+    "§8Asiento · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte (hasta 3)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sofa_3",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sofa-3-qp.png"
+  },
+  "mueble_tele_grande": {
+   "material": "paper",
+   "nombre": "§x§8§F§D§3§F§FTelevisor Grande",
+   "lore": [
+    "§8Electrónica · Mueble",
+    "",
+    "§7Click derecho en una pared para colgarlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_tele_grande_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-tele-grande-qp.png"
+  },
+  "mueble_mueble_tv": {
+   "material": "paper",
+   "nombre": "§x§C§9§8§E§5§AMueble de TV",
+   "lore": [
+    "§8Mueble · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Se pueden poner cosas encima",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_mueble_tv",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-mueble-tv-qp.png"
+  },
+  "mueble_mesa_larga": {
+   "material": "paper",
+   "nombre": "§x§D§9§A§0§6§6Mesa Larga",
+   "lore": [
+    "§8Mesa · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Se pueden poner cosas encima",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_mesa_larga",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-mesa-larga-qp.png"
+  },
+  "mueble_alfombra_grande": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8Alfombra Grande",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Se pueden poner cosas encima",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_alfombra_grande",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-alfombra-grande-qp.png"
+  },
+  "mueble_mostrador": {
+   "material": "paper",
+   "nombre": "§x§F§5§C§1§6§CMostrador",
+   "lore": [
+    "§8Tienda · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Se pueden poner cosas encima",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_mostrador",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-mostrador-qp.png"
+  },
+  "mueble_caja_registradora": {
+   "material": "paper",
+   "nombre": "§x§F§5§C§1§6§CCaja Registradora",
+   "lore": [
+    "§8Tienda · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_caja_registradora",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-caja-registradora-qp.png"
+  },
+  "mueble_vitrina": {
+   "material": "paper",
+   "nombre": "§x§F§5§C§1§6§CVitrina",
+   "lore": [
+    "§8Tienda · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Se pueden poner cosas encima",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_vitrina",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-vitrina-qp.png"
+  },
+  "mueble_estante_tienda": {
+   "material": "paper",
+   "nombre": "§x§F§5§C§1§6§CEstante de Tienda",
+   "lore": [
+    "§8Tienda · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_estante_tienda",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-estante-tienda-qp.png"
+  },
+  "mueble_perchero": {
+   "material": "paper",
+   "nombre": "§x§F§5§C§1§6§CPerchero con Ropa",
+   "lore": [
+    "§8Tienda · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_perchero",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-perchero-qp.png"
+  },
+  "mueble_maniqui": {
+   "material": "paper",
+   "nombre": "§x§F§5§C§1§6§CManiquí",
+   "lore": [
+    "§8Tienda · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_maniqui",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-maniqui-qp.png"
+  },
+  "mueble_letrero_abierto": {
+   "material": "paper",
+   "nombre": "§x§F§5§C§1§6§CLetrero de Abierto",
+   "lore": [
+    "§8Tienda · Mueble",
+    "",
+    "§7Click derecho en una pared para colgarlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§x§F§F§E§0§8§ADa luz (nivel 9)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_letrero_abierto_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-letrero-abierto-qp.png"
+  },
+  "mueble_cajon_frutas": {
+   "material": "paper",
+   "nombre": "§x§F§5§C§1§6§CCajón de Frutas",
+   "lore": [
+    "§8Tienda · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_cajon_frutas",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-cajon-frutas-qp.png"
+  },
+  "mueble_pizarra_menu": {
+   "material": "paper",
+   "nombre": "§x§F§5§C§1§6§CPizarra de Menú",
+   "lore": [
+    "§8Tienda · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_pizarra_menu",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-pizarra-menu-qp.png"
+  },
+  "mueble_cafetera": {
+   "material": "paper",
+   "nombre": "§x§F§5§C§1§6§CCafetera",
+   "lore": [
+    "§8Tienda · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_cafetera",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-cafetera-qp.png"
+  },
+  "mueble_toldo": {
+   "material": "paper",
+   "nombre": "§x§F§5§C§1§6§CToldo de Tienda",
+   "lore": [
+    "§8Tienda · Mueble",
+    "",
+    "§7Click derecho en una pared para colgarlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_toldo",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-toldo-qp.png"
+  },
+  "mueble_parrilla": {
+   "material": "paper",
+   "nombre": "§x§9§B§D§6§7§AParrilla",
+   "lore": [
+    "§8Jardín · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§x§F§F§E§0§8§ADa luz (nivel 12)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_parrilla_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-parrilla-qp.png"
+  },
+  "mueble_tumbona": {
+   "material": "paper",
+   "nombre": "§x§9§B§D§6§7§ATumbona",
+   "lore": [
+    "§8Jardín · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_tumbona",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-tumbona-qp.png"
+  },
+  "mueble_mesa_sombrilla": {
+   "material": "paper",
+   "nombre": "§x§9§B§D§6§7§AMesa con Sombrilla",
+   "lore": [
+    "§8Jardín · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Se pueden poner cosas encima",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_mesa_sombrilla",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-mesa-sombrilla-qp.png"
+  },
+  "mueble_enano_jardin": {
+   "material": "paper",
+   "nombre": "§x§9§B§D§6§7§AEnano de Jardín",
+   "lore": [
+    "§8Jardín · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_enano_jardin",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-enano-jardin-qp.png"
+  },
+  "mueble_carretilla": {
+   "material": "paper",
+   "nombre": "§x§9§B§D§6§7§ACarretilla",
+   "lore": [
+    "§8Jardín · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_carretilla",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-carretilla-qp.png"
+  },
+  "mueble_bebedero_pajaros": {
+   "material": "paper",
+   "nombre": "§x§9§B§D§6§7§ABebedero de Pájaros",
+   "lore": [
+    "§8Jardín · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_bebedero_pajaros",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-bebedero-pajaros-qp.png"
+  },
+  "mueble_jardinera": {
+   "material": "paper",
+   "nombre": "§x§9§B§D§6§7§AJardinera Larga",
+   "lore": [
+    "§8Jardín · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_jardinera",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-jardinera-qp.png"
+  },
+  "mueble_hamaca": {
+   "material": "paper",
+   "nombre": "§x§9§B§D§6§7§AHamaca",
+   "lore": [
+    "§8Jardín · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_hamaca",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-hamaca-qp.png"
+  },
+  "mueble_telarana": {
+   "material": "paper",
+   "nombre": "§x§C§4§5§C§5§CTelaraña",
+   "lore": [
+    "§8Tétrico · Mueble",
+    "",
+    "§7Click derecho en una pared para colgarlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_telarana",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-telarana-qp.png"
+  },
+  "mueble_charco_sangre": {
+   "material": "paper",
+   "nombre": "§x§C§4§5§C§5§CCharco de Sangre",
+   "lore": [
+    "§8Tétrico · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_charco_sangre",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-charco-sangre-qp.png"
+  },
+  "mueble_sangre_pared": {
+   "material": "paper",
+   "nombre": "§x§C§4§5§C§5§CSangre en la Pared",
+   "lore": [
+    "§8Tétrico · Mueble",
+    "",
+    "§7Click derecho en una pared para colgarlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_sangre_pared",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-sangre-pared-qp.png"
+  },
+  "mueble_esqueleto_sentado": {
+   "material": "paper",
+   "nombre": "§x§C§4§5§C§5§CEsqueleto Sentado",
+   "lore": [
+    "§8Tétrico · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_esqueleto_sentado",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-esqueleto-sentado-qp.png"
+  },
+  "mueble_esqueleto_encadenado": {
+   "material": "paper",
+   "nombre": "§x§C§4§5§C§5§CEsqueleto Encadenado",
+   "lore": [
+    "§8Tétrico · Mueble",
+    "",
+    "§7Click derecho en una pared para colgarlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_esqueleto_encadenado",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-esqueleto-encadenado-qp.png"
+  },
+  "mueble_jaula_colgante": {
+   "material": "paper",
+   "nombre": "§x§C§4§5§C§5§CJaula Colgante",
+   "lore": [
+    "§8Tétrico · Mueble",
+    "",
+    "§7Click derecho en el techo para colgarlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_jaula_colgante",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-jaula-colgante-qp.png"
+  },
+  "mueble_circulo_ritual": {
+   "material": "paper",
+   "nombre": "§x§C§4§5§C§5§CCírculo Ritual",
+   "lore": [
+    "§8Tétrico · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§x§F§F§E§0§8§ADa luz (nivel 7)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_circulo_ritual_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-circulo-ritual-qp.png"
+  },
+  "mueble_altar_ritual": {
+   "material": "paper",
+   "nombre": "§x§C§4§5§C§5§CAltar Ritual",
+   "lore": [
+    "§8Tétrico · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§x§F§F§E§0§8§ADa luz (nivel 10)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_altar_ritual_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-altar-ritual-qp.png"
+  },
+  "mueble_calavera_vela": {
+   "material": "paper",
+   "nombre": "§x§C§4§5§C§5§CCalavera con Vela",
+   "lore": [
+    "§8Tétrico · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§x§F§F§E§0§8§ADa luz (nivel 10)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_calavera_vela_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-calavera-vela-qp.png"
+  },
+  "mueble_huesos": {
+   "material": "paper",
+   "nombre": "§x§C§4§5§C§5§CPila de Huesos",
+   "lore": [
+    "§8Tétrico · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_huesos",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-huesos-qp.png"
+  },
+  "mueble_ataud": {
+   "material": "paper",
+   "nombre": "§x§C§4§5§C§5§CAtaúd",
+   "lore": [
+    "§8Tétrico · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Se pueden poner cosas encima",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_ataud",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-ataud-qp.png"
+  },
+  "mueble_lapida": {
+   "material": "paper",
+   "nombre": "§x§C§4§5§C§5§CLápida",
+   "lore": [
+    "§8Tétrico · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_lapida",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-lapida-qp.png"
+  },
+  "mueble_cepo": {
+   "material": "paper",
+   "nombre": "§x§C§4§5§C§5§CCepo",
+   "lore": [
+    "§8Tétrico · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_cepo",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-cepo-qp.png"
+  },
+  "mueble_antorcha_calabozo": {
+   "material": "paper",
+   "nombre": "§x§C§4§5§C§5§CAntorcha de Calabozo",
+   "lore": [
+    "§8Tétrico · Mueble",
+    "",
+    "§7Click derecho en una pared para colgarlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§x§F§F§E§0§8§ADa luz (nivel 14)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_antorcha_calabozo_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-antorcha-calabozo-qp.png"
+  },
+  "mueble_caldero_bruja": {
+   "material": "paper",
+   "nombre": "§x§C§4§5§C§5§CCaldero de Bruja",
+   "lore": [
+    "§8Tétrico · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§x§F§F§E§0§8§ADa luz (nivel 9)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_caldero_bruja_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-caldero-bruja-qp.png"
+  },
+  "mueble_farola": {
+   "material": "paper",
+   "nombre": "§x§F§F§E§0§8§AFarola de Parque",
+   "lore": [
+    "§8Luz · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§x§F§F§E§0§8§ADa luz (nivel 15)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_farola_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-farola-qp.png"
+  },
+  "mueble_farola_doble": {
+   "material": "paper",
+   "nombre": "§x§F§F§E§0§8§AFarola Doble",
+   "lore": [
+    "§8Luz · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§x§F§F§E§0§8§ADa luz (nivel 15)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_farola_doble_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-farola-doble-qp.png"
+  },
+  "mueble_farola_moderna": {
+   "material": "paper",
+   "nombre": "§x§F§F§E§0§8§AFarola Moderna",
+   "lore": [
+    "§8Luz · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para prenderlo o apagarlo",
+    "§x§F§F§E§0§8§ADa luz (nivel 15)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_farola_moderna_on",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-farola-moderna-qp.png"
+  },
+  "mueble_banca_parque": {
+   "material": "paper",
+   "nombre": "§x§7§F§C§8§A§9Banca de Parque",
+   "lore": [
+    "§8Parque · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte (hasta 3)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_banca_parque",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-banca-parque-qp.png"
+  },
+  "mueble_basurero": {
+   "material": "paper",
+   "nombre": "§x§7§F§C§8§A§9Basurero",
+   "lore": [
+    "§8Parque · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_basurero",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-basurero-qp.png"
+  },
+  "mueble_fuente": {
+   "material": "paper",
+   "nombre": "§x§7§F§C§8§A§9Fuente",
+   "lore": [
+    "§8Parque · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_fuente",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-fuente-qp.png"
+  },
+  "mueble_columpio": {
+   "material": "paper",
+   "nombre": "§x§7§F§C§8§A§9Columpio",
+   "lore": [
+    "§8Parque · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_columpio",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-columpio-qp.png"
+  },
+  "mueble_tobogan": {
+   "material": "paper",
+   "nombre": "§x§7§F§C§8§A§9Tobogán",
+   "lore": [
+    "§8Parque · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_tobogan",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-tobogan-qp.png"
+  },
+  "mueble_hidrante": {
+   "material": "paper",
+   "nombre": "§x§7§F§C§8§A§9Hidrante",
+   "lore": [
+    "§8Parque · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_hidrante",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-hidrante-qp.png"
+  },
+  "mueble_seto": {
+   "material": "paper",
+   "nombre": "§x§7§F§C§8§A§9Arbusto Recortado",
+   "lore": [
+    "§8Parque · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_seto",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-seto-qp.png"
+  },
+  "mueble_buzon": {
+   "material": "paper",
+   "nombre": "§x§7§F§C§8§A§9Buzón",
+   "lore": [
+    "§8Parque · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_buzon",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-buzon-qp.png"
+  },
+  "mueble_casino_slot_morado": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8QuasoSlot Morada",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_casino_slot_morado",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-casino-slot-morado-qp.png"
+  },
+  "mueble_casino_slot_rosa": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8QuasoSlot Rosa",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_casino_slot_rosa",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-casino-slot-rosa-qp.png"
+  },
+  "mueble_casino_slot_rojo": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8QuasoSlot Roja",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_casino_slot_rojo",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-casino-slot-rojo-qp.png"
+  },
+  "mueble_casino_slot_naranja": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8QuasoSlot Naranja",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_casino_slot_naranja",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-casino-slot-naranja-qp.png"
+  },
+  "mueble_casino_slot_dorado": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8QuasoSlot Dorada",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_casino_slot_dorado",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-casino-slot-dorado-qp.png"
+  },
+  "mueble_casino_slot_verde": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8QuasoSlot Verde",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_casino_slot_verde",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-casino-slot-verde-qp.png"
+  },
+  "mueble_casino_slot_celeste": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8QuasoSlot Celeste",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_casino_slot_celeste",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-casino-slot-celeste-qp.png"
+  },
+  "mueble_casino_slot_azul": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8QuasoSlot Azul",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_casino_slot_azul",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-casino-slot-azul-qp.png"
+  },
+  "mueble_casino_blackjack": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8Mesa de Blackjack",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_casino_blackjack",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-casino-blackjack-qp.png"
+  },
+  "mueble_casino_poker": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8Mesa de Póker",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte (hasta 4)",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_casino_poker",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-casino-poker-qp.png"
+  },
+  "mueble_casino_tres_en_raya": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8Tres en Raya",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_casino_tres_en_raya",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-casino-tres-en-raya-qp.png"
+  },
+  "mueble_casino_conecta4": {
+   "material": "paper",
+   "nombre": "§x§F§2§B§8§D§8Conecta 4",
+   "lore": [
+    "§8Decoración · Mueble",
+    "",
+    "§7Click derecho en el suelo para ponerlo",
+    "§7Click derecho para sentarte",
+    "§7Shift + click derecho para recogerlo"
+   ],
+   "modelo": "minecraft:mueble_casino_conecta4",
+   "maxStack": 16,
+   "custom": true,
+   "textura": "assets/uploads/textura-mueble-casino-conecta4-qp.png"
+  },
+  "ascensor": {
+   "material": "shulker_box",
+   "nombre": "§x§B§5§8§F§B§5Ascensor",
+   "lore": [
+    "§7Ponlo y párate encima:",
+    "§7salta para subir al de arriba",
+    "§7y agáchate para bajar al de abajo.",
+    "§8(del mismo color y en la misma columna)",
+    "§7Shift + clic derecho (sin un bloque en la mano):",
+    "§7esconde o muestra el cartel de encima."
+   ],
+   "modelo": "minecraft:ascensor",
+   "maxStack": 64,
+   "custom": true,
+   "textura": "assets/uploads/textura-ascensor-qp.png"
+  },
+  "ascensor_blanco": {
+   "material": "white_shulker_box",
+   "nombre": "§x§F§2§F§2§F§2Ascensor Blanco",
+   "lore": [
+    "§7Ponlo y párate encima:",
+    "§7salta para subir al de arriba",
+    "§7y agáchate para bajar al de abajo.",
+    "§8(del mismo color y en la misma columna)",
+    "§7Shift + clic derecho (sin un bloque en la mano):",
+    "§7esconde o muestra el cartel de encima."
+   ],
+   "modelo": "minecraft:ascensor_blanco",
+   "maxStack": 64,
+   "custom": true,
+   "textura": "assets/uploads/textura-ascensor-blanco-qp.png"
+  },
+  "ascensor_gris_claro": {
+   "material": "light_gray_shulker_box",
+   "nombre": "§x§A§8§A§8§A§0Ascensor Gris Claro",
+   "lore": [
+    "§7Ponlo y párate encima:",
+    "§7salta para subir al de arriba",
+    "§7y agáchate para bajar al de abajo.",
+    "§8(del mismo color y en la misma columna)",
+    "§7Shift + clic derecho (sin un bloque en la mano):",
+    "§7esconde o muestra el cartel de encima."
+   ],
+   "modelo": "minecraft:ascensor_gris_claro",
+   "maxStack": 64,
+   "custom": true,
+   "textura": "assets/uploads/textura-ascensor-gris-claro-qp.png"
+  },
+  "ascensor_gris": {
+   "material": "gray_shulker_box",
+   "nombre": "§x§7§A§7§F§8§4Ascensor Gris",
+   "lore": [
+    "§7Ponlo y párate encima:",
+    "§7salta para subir al de arriba",
+    "§7y agáchate para bajar al de abajo.",
+    "§8(del mismo color y en la misma columna)",
+    "§7Shift + clic derecho (sin un bloque en la mano):",
+    "§7esconde o muestra el cartel de encima."
+   ],
+   "modelo": "minecraft:ascensor_gris",
+   "maxStack": 64,
+   "custom": true,
+   "textura": "assets/uploads/textura-ascensor-gris-qp.png"
+  },
+  "ascensor_negro": {
+   "material": "black_shulker_box",
+   "nombre": "§x§5§A§5§A§6§6Ascensor Negro",
+   "lore": [
+    "§7Ponlo y párate encima:",
+    "§7salta para subir al de arriba",
+    "§7y agáchate para bajar al de abajo.",
+    "§8(del mismo color y en la misma columna)",
+    "§7Shift + clic derecho (sin un bloque en la mano):",
+    "§7esconde o muestra el cartel de encima."
+   ],
+   "modelo": "minecraft:ascensor_negro",
+   "maxStack": 64,
+   "custom": true,
+   "textura": "assets/uploads/textura-ascensor-negro-qp.png"
+  },
+  "ascensor_marron": {
+   "material": "brown_shulker_box",
+   "nombre": "§x§A§0§7§1§4§AAscensor Marrón",
+   "lore": [
+    "§7Ponlo y párate encima:",
+    "§7salta para subir al de arriba",
+    "§7y agáchate para bajar al de abajo.",
+    "§8(del mismo color y en la misma columna)",
+    "§7Shift + clic derecho (sin un bloque en la mano):",
+    "§7esconde o muestra el cartel de encima."
+   ],
+   "modelo": "minecraft:ascensor_marron",
+   "maxStack": 64,
+   "custom": true,
+   "textura": "assets/uploads/textura-ascensor-marron-qp.png"
+  },
+  "ascensor_rojo": {
+   "material": "red_shulker_box",
+   "nombre": "§x§E§0§5§2§5§2Ascensor Rojo",
+   "lore": [
+    "§7Ponlo y párate encima:",
+    "§7salta para subir al de arriba",
+    "§7y agáchate para bajar al de abajo.",
+    "§8(del mismo color y en la misma columna)",
+    "§7Shift + clic derecho (sin un bloque en la mano):",
+    "§7esconde o muestra el cartel de encima."
+   ],
+   "modelo": "minecraft:ascensor_rojo",
+   "maxStack": 64,
+   "custom": true,
+   "textura": "assets/uploads/textura-ascensor-rojo-qp.png"
+  },
+  "ascensor_naranja": {
+   "material": "orange_shulker_box",
+   "nombre": "§x§F§5§9§3§2§BAscensor Naranja",
+   "lore": [
+    "§7Ponlo y párate encima:",
+    "§7salta para subir al de arriba",
+    "§7y agáchate para bajar al de abajo.",
+    "§8(del mismo color y en la misma columna)",
+    "§7Shift + clic derecho (sin un bloque en la mano):",
+    "§7esconde o muestra el cartel de encima."
+   ],
+   "modelo": "minecraft:ascensor_naranja",
+   "maxStack": 64,
+   "custom": true,
+   "textura": "assets/uploads/textura-ascensor-naranja-qp.png"
+  },
+  "ascensor_amarillo": {
+   "material": "yellow_shulker_box",
+   "nombre": "§x§F§8§D§2§3§AAscensor Amarillo",
+   "lore": [
+    "§7Ponlo y párate encima:",
+    "§7salta para subir al de arriba",
+    "§7y agáchate para bajar al de abajo.",
+    "§8(del mismo color y en la misma columna)",
+    "§7Shift + clic derecho (sin un bloque en la mano):",
+    "§7esconde o muestra el cartel de encima."
+   ],
+   "modelo": "minecraft:ascensor_amarillo",
+   "maxStack": 64,
+   "custom": true,
+   "textura": "assets/uploads/textura-ascensor-amarillo-qp.png"
+  },
+  "ascensor_lima": {
+   "material": "lime_shulker_box",
+   "nombre": "§x§8§B§D§4§3§AAscensor Lima",
+   "lore": [
+    "§7Ponlo y párate encima:",
+    "§7salta para subir al de arriba",
+    "§7y agáchate para bajar al de abajo.",
+    "§8(del mismo color y en la misma columna)",
+    "§7Shift + clic derecho (sin un bloque en la mano):",
+    "§7esconde o muestra el cartel de encima."
+   ],
+   "modelo": "minecraft:ascensor_lima",
+   "maxStack": 64,
+   "custom": true,
+   "textura": "assets/uploads/textura-ascensor-lima-qp.png"
+  },
+  "ascensor_verde": {
+   "material": "green_shulker_box",
+   "nombre": "§x§6§F§9§A§3§AAscensor Verde",
+   "lore": [
+    "§7Ponlo y párate encima:",
+    "§7salta para subir al de arriba",
+    "§7y agáchate para bajar al de abajo.",
+    "§8(del mismo color y en la misma columna)",
+    "§7Shift + clic derecho (sin un bloque en la mano):",
+    "§7esconde o muestra el cartel de encima."
+   ],
+   "modelo": "minecraft:ascensor_verde",
+   "maxStack": 64,
+   "custom": true,
+   "textura": "assets/uploads/textura-ascensor-verde-qp.png"
+  },
+  "ascensor_cian": {
+   "material": "cyan_shulker_box",
+   "nombre": "§x§2§F§B§3§B§8Ascensor Cian",
+   "lore": [
+    "§7Ponlo y párate encima:",
+    "§7salta para subir al de arriba",
+    "§7y agáchate para bajar al de abajo.",
+    "§8(del mismo color y en la misma columna)",
+    "§7Shift + clic derecho (sin un bloque en la mano):",
+    "§7esconde o muestra el cartel de encima."
+   ],
+   "modelo": "minecraft:ascensor_cian",
+   "maxStack": 64,
+   "custom": true,
+   "textura": "assets/uploads/textura-ascensor-cian-qp.png"
+  },
+  "ascensor_celeste": {
+   "material": "light_blue_shulker_box",
+   "nombre": "§x§5§C§C§2§E§CAscensor Celeste",
+   "lore": [
+    "§7Ponlo y párate encima:",
+    "§7salta para subir al de arriba",
+    "§7y agáchate para bajar al de abajo.",
+    "§8(del mismo color y en la misma columna)",
+    "§7Shift + clic derecho (sin un bloque en la mano):",
+    "§7esconde o muestra el cartel de encima."
+   ],
+   "modelo": "minecraft:ascensor_celeste",
+   "maxStack": 64,
+   "custom": true,
+   "textura": "assets/uploads/textura-ascensor-celeste-qp.png"
+  },
+  "ascensor_azul": {
+   "material": "blue_shulker_box",
+   "nombre": "§x§5§A§6§B§E§0Ascensor Azul",
+   "lore": [
+    "§7Ponlo y párate encima:",
+    "§7salta para subir al de arriba",
+    "§7y agáchate para bajar al de abajo.",
+    "§8(del mismo color y en la misma columna)",
+    "§7Shift + clic derecho (sin un bloque en la mano):",
+    "§7esconde o muestra el cartel de encima."
+   ],
+   "modelo": "minecraft:ascensor_azul",
+   "maxStack": 64,
+   "custom": true,
+   "textura": "assets/uploads/textura-ascensor-azul-qp.png"
+  },
+  "ascensor_morado": {
+   "material": "purple_shulker_box",
+   "nombre": "§x§A§2§6§5§D§6Ascensor Morado",
+   "lore": [
+    "§7Ponlo y párate encima:",
+    "§7salta para subir al de arriba",
+    "§7y agáchate para bajar al de abajo.",
+    "§8(del mismo color y en la misma columna)",
+    "§7Shift + clic derecho (sin un bloque en la mano):",
+    "§7esconde o muestra el cartel de encima."
+   ],
+   "modelo": "minecraft:ascensor_morado",
+   "maxStack": 64,
+   "custom": true,
+   "textura": "assets/uploads/textura-ascensor-morado-qp.png"
+  },
+  "ascensor_magenta": {
+   "material": "magenta_shulker_box",
+   "nombre": "§x§D§7§6§A§D§0Ascensor Magenta",
+   "lore": [
+    "§7Ponlo y párate encima:",
+    "§7salta para subir al de arriba",
+    "§7y agáchate para bajar al de abajo.",
+    "§8(del mismo color y en la misma columna)",
+    "§7Shift + clic derecho (sin un bloque en la mano):",
+    "§7esconde o muestra el cartel de encima."
+   ],
+   "modelo": "minecraft:ascensor_magenta",
+   "maxStack": 64,
+   "custom": true,
+   "textura": "assets/uploads/textura-ascensor-magenta-qp.png"
+  },
+  "ascensor_rosa": {
+   "material": "pink_shulker_box",
+   "nombre": "§x§F§5§9§B§B§DAscensor Rosa",
+   "lore": [
+    "§7Ponlo y párate encima:",
+    "§7salta para subir al de arriba",
+    "§7y agáchate para bajar al de abajo.",
+    "§8(del mismo color y en la misma columna)",
+    "§7Shift + clic derecho (sin un bloque en la mano):",
+    "§7esconde o muestra el cartel de encima."
+   ],
+   "modelo": "minecraft:ascensor_rosa",
+   "maxStack": 64,
+   "custom": true,
+   "textura": "assets/uploads/textura-ascensor-rosa-qp.png"
+  },
+  "cofre_seguro_blanco": {
+   "material": "chest",
+   "nombre": "§x§F§2§F§2§F§2Cofre Seguro Blanco",
+   "lore": [
+    "§x§B§9§B§4§C§7La primera vez que lo abras le pones una",
+    "§x§B§9§B§4§C§7contraseña numérica (de 2 a 8 números).",
+    "§x§B§9§B§4§C§7Tú lo abres directo; los demás, con la contraseña.",
+    "§x§B§9§B§4§C§7Solo tú lo puedes romper: ni las explosiones pueden.",
+    "§x§8§E§8§A§9§CSe une con otro tuyo del mismo color."
+   ],
+   "modelo": "minecraft:cofre_seguro_blanco",
+   "custom": true,
+   "textura": "assets/uploads/textura-cofre-seguro-blanco-qp.png"
+  },
+  "cofre_seguro_gris_claro": {
+   "material": "chest",
+   "nombre": "§x§C§4§C§4§B§CCofre Seguro Gris Claro",
+   "lore": [
+    "§x§B§9§B§4§C§7La primera vez que lo abras le pones una",
+    "§x§B§9§B§4§C§7contraseña numérica (de 2 a 8 números).",
+    "§x§B§9§B§4§C§7Tú lo abres directo; los demás, con la contraseña.",
+    "§x§B§9§B§4§C§7Solo tú lo puedes romper: ni las explosiones pueden.",
+    "§x§8§E§8§A§9§CSe une con otro tuyo del mismo color."
+   ],
+   "modelo": "minecraft:cofre_seguro_gris_claro",
+   "custom": true,
+   "textura": "assets/uploads/textura-cofre-seguro-gris-claro-qp.png"
+  },
+  "cofre_seguro_gris": {
+   "material": "chest",
+   "nombre": "§x§8§F§9§6§9§ECofre Seguro Gris",
+   "lore": [
+    "§x§B§9§B§4§C§7La primera vez que lo abras le pones una",
+    "§x§B§9§B§4§C§7contraseña numérica (de 2 a 8 números).",
+    "§x§B§9§B§4§C§7Tú lo abres directo; los demás, con la contraseña.",
+    "§x§B§9§B§4§C§7Solo tú lo puedes romper: ni las explosiones pueden.",
+    "§x§8§E§8§A§9§CSe une con otro tuyo del mismo color."
+   ],
+   "modelo": "minecraft:cofre_seguro_gris",
+   "custom": true,
+   "textura": "assets/uploads/textura-cofre-seguro-gris-qp.png"
+  },
+  "cofre_seguro_negro": {
+   "material": "chest",
+   "nombre": "§x§6§A§6§A§7§8Cofre Seguro Negro",
+   "lore": [
+    "§x§B§9§B§4§C§7La primera vez que lo abras le pones una",
+    "§x§B§9§B§4§C§7contraseña numérica (de 2 a 8 números).",
+    "§x§B§9§B§4§C§7Tú lo abres directo; los demás, con la contraseña.",
+    "§x§B§9§B§4§C§7Solo tú lo puedes romper: ni las explosiones pueden.",
+    "§x§8§E§8§A§9§CSe une con otro tuyo del mismo color."
+   ],
+   "modelo": "minecraft:cofre_seguro_negro",
+   "custom": true,
+   "textura": "assets/uploads/textura-cofre-seguro-negro-qp.png"
+  },
+  "cofre_seguro_marron": {
+   "material": "chest",
+   "nombre": "§x§B§0§7§A§4§FCofre Seguro Marrón",
+   "lore": [
+    "§x§B§9§B§4§C§7La primera vez que lo abras le pones una",
+    "§x§B§9§B§4§C§7contraseña numérica (de 2 a 8 números).",
+    "§x§B§9§B§4§C§7Tú lo abres directo; los demás, con la contraseña.",
+    "§x§B§9§B§4§C§7Solo tú lo puedes romper: ni las explosiones pueden.",
+    "§x§8§E§8§A§9§CSe une con otro tuyo del mismo color."
+   ],
+   "modelo": "minecraft:cofre_seguro_marron",
+   "custom": true,
+   "textura": "assets/uploads/textura-cofre-seguro-marron-qp.png"
+  },
+  "cofre_seguro_rojo": {
+   "material": "chest",
+   "nombre": "§x§E§F§5§5§6§0Cofre Seguro Rojo",
+   "lore": [
+    "§x§B§9§B§4§C§7La primera vez que lo abras le pones una",
+    "§x§B§9§B§4§C§7contraseña numérica (de 2 a 8 números).",
+    "§x§B§9§B§4§C§7Tú lo abres directo; los demás, con la contraseña.",
+    "§x§B§9§B§4§C§7Solo tú lo puedes romper: ni las explosiones pueden.",
+    "§x§8§E§8§A§9§CSe une con otro tuyo del mismo color."
+   ],
+   "modelo": "minecraft:cofre_seguro_rojo",
+   "custom": true,
+   "textura": "assets/uploads/textura-cofre-seguro-rojo-qp.png"
+  },
+  "cofre_seguro_naranja": {
+   "material": "chest",
+   "nombre": "§x§F§7§A§0§4§ACofre Seguro Naranja",
+   "lore": [
+    "§x§B§9§B§4§C§7La primera vez que lo abras le pones una",
+    "§x§B§9§B§4§C§7contraseña numérica (de 2 a 8 números).",
+    "§x§B§9§B§4§C§7Tú lo abres directo; los demás, con la contraseña.",
+    "§x§B§9§B§4§C§7Solo tú lo puedes romper: ni las explosiones pueden.",
+    "§x§8§E§8§A§9§CSe une con otro tuyo del mismo color."
+   ],
+   "modelo": "minecraft:cofre_seguro_naranja",
+   "custom": true,
+   "textura": "assets/uploads/textura-cofre-seguro-naranja-qp.png"
+  },
+  "cofre_seguro_amarillo": {
+   "material": "chest",
+   "nombre": "§x§F§8§D§6§4§ECofre Seguro Amarillo",
+   "lore": [
+    "§x§B§9§B§4§C§7La primera vez que lo abras le pones una",
+    "§x§B§9§B§4§C§7contraseña numérica (de 2 a 8 números).",
+    "§x§B§9§B§4§C§7Tú lo abres directo; los demás, con la contraseña.",
+    "§x§B§9§B§4§C§7Solo tú lo puedes romper: ni las explosiones pueden.",
+    "§x§8§E§8§A§9§CSe une con otro tuyo del mismo color."
+   ],
+   "modelo": "minecraft:cofre_seguro_amarillo",
+   "custom": true,
+   "textura": "assets/uploads/textura-cofre-seguro-amarillo-qp.png"
+  },
+  "cofre_seguro_lima": {
+   "material": "chest",
+   "nombre": "§x§9§F§D§C§5§ACofre Seguro Lima",
+   "lore": [
+    "§x§B§9§B§4§C§7La primera vez que lo abras le pones una",
+    "§x§B§9§B§4§C§7contraseña numérica (de 2 a 8 números).",
+    "§x§B§9§B§4§C§7Tú lo abres directo; los demás, con la contraseña.",
+    "§x§B§9§B§4§C§7Solo tú lo puedes romper: ni las explosiones pueden.",
+    "§x§8§E§8§A§9§CSe une con otro tuyo del mismo color."
+   ],
+   "modelo": "minecraft:cofre_seguro_lima",
+   "custom": true,
+   "textura": "assets/uploads/textura-cofre-seguro-lima-qp.png"
+  },
+  "cofre_seguro_verde": {
+   "material": "chest",
+   "nombre": "§x§7§3§A§6§4§ACofre Seguro Verde",
+   "lore": [
+    "§x§B§9§B§4§C§7La primera vez que lo abras le pones una",
+    "§x§B§9§B§4§C§7contraseña numérica (de 2 a 8 números).",
+    "§x§B§9§B§4§C§7Tú lo abres directo; los demás, con la contraseña.",
+    "§x§B§9§B§4§C§7Solo tú lo puedes romper: ni las explosiones pueden.",
+    "§x§8§E§8§A§9§CSe une con otro tuyo del mismo color."
+   ],
+   "modelo": "minecraft:cofre_seguro_verde",
+   "custom": true,
+   "textura": "assets/uploads/textura-cofre-seguro-verde-qp.png"
+  },
+  "cofre_seguro_cian": {
+   "material": "chest",
+   "nombre": "§x§3§F§B§F§C§2Cofre Seguro Cian",
+   "lore": [
+    "§x§B§9§B§4§C§7La primera vez que lo abras le pones una",
+    "§x§B§9§B§4§C§7contraseña numérica (de 2 a 8 números).",
+    "§x§B§9§B§4§C§7Tú lo abres directo; los demás, con la contraseña.",
+    "§x§B§9§B§4§C§7Solo tú lo puedes romper: ni las explosiones pueden.",
+    "§x§8§E§8§A§9§CSe une con otro tuyo del mismo color."
+   ],
+   "modelo": "minecraft:cofre_seguro_cian",
+   "custom": true,
+   "textura": "assets/uploads/textura-cofre-seguro-cian-qp.png"
+  },
+  "cofre_seguro_celeste": {
+   "material": "chest",
+   "nombre": "§x§7§9§C§D§F§0Cofre Seguro Celeste",
+   "lore": [
+    "§x§B§9§B§4§C§7La primera vez que lo abras le pones una",
+    "§x§B§9§B§4§C§7contraseña numérica (de 2 a 8 números).",
+    "§x§B§9§B§4§C§7Tú lo abres directo; los demás, con la contraseña.",
+    "§x§B§9§B§4§C§7Solo tú lo puedes romper: ni las explosiones pueden.",
+    "§x§8§E§8§A§9§CSe une con otro tuyo del mismo color."
+   ],
+   "modelo": "minecraft:cofre_seguro_celeste",
+   "custom": true,
+   "textura": "assets/uploads/textura-cofre-seguro-celeste-qp.png"
+  },
+  "cofre_seguro_azul": {
+   "material": "chest",
+   "nombre": "§x§6§F§8§0§E§ECofre Seguro Azul",
+   "lore": [
+    "§x§B§9§B§4§C§7La primera vez que lo abras le pones una",
+    "§x§B§9§B§4§C§7contraseña numérica (de 2 a 8 números).",
+    "§x§B§9§B§4§C§7Tú lo abres directo; los demás, con la contraseña.",
+    "§x§B§9§B§4§C§7Solo tú lo puedes romper: ni las explosiones pueden.",
+    "§x§8§E§8§A§9§CSe une con otro tuyo del mismo color."
+   ],
+   "modelo": "minecraft:cofre_seguro_azul",
+   "custom": true,
+   "textura": "assets/uploads/textura-cofre-seguro-azul-qp.png"
+  },
+  "cofre_seguro_morado": {
+   "material": "chest",
+   "nombre": "§x§A§D§7§A§E§0Cofre Seguro Morado",
+   "lore": [
+    "§x§B§9§B§4§C§7La primera vez que lo abras le pones una",
+    "§x§B§9§B§4§C§7contraseña numérica (de 2 a 8 números).",
+    "§x§B§9§B§4§C§7Tú lo abres directo; los demás, con la contraseña.",
+    "§x§B§9§B§4§C§7Solo tú lo puedes romper: ni las explosiones pueden.",
+    "§x§8§E§8§A§9§CSe une con otro tuyo del mismo color."
+   ],
+   "modelo": "minecraft:cofre_seguro_morado",
+   "custom": true,
+   "textura": "assets/uploads/textura-cofre-seguro-morado-qp.png"
+  },
+  "cofre_seguro_magenta": {
+   "material": "chest",
+   "nombre": "§x§D§E§7§B§D§6Cofre Seguro Magenta",
+   "lore": [
+    "§x§B§9§B§4§C§7La primera vez que lo abras le pones una",
+    "§x§B§9§B§4§C§7contraseña numérica (de 2 a 8 números).",
+    "§x§B§9§B§4§C§7Tú lo abres directo; los demás, con la contraseña.",
+    "§x§B§9§B§4§C§7Solo tú lo puedes romper: ni las explosiones pueden.",
+    "§x§8§E§8§A§9§CSe une con otro tuyo del mismo color."
+   ],
+   "modelo": "minecraft:cofre_seguro_magenta",
+   "custom": true,
+   "textura": "assets/uploads/textura-cofre-seguro-magenta-qp.png"
+  },
+  "cofre_seguro_rosa": {
+   "material": "chest",
+   "nombre": "§x§F§7§A§6§C§5Cofre Seguro Rosa",
+   "lore": [
+    "§x§B§9§B§4§C§7La primera vez que lo abras le pones una",
+    "§x§B§9§B§4§C§7contraseña numérica (de 2 a 8 números).",
+    "§x§B§9§B§4§C§7Tú lo abres directo; los demás, con la contraseña.",
+    "§x§B§9§B§4§C§7Solo tú lo puedes romper: ni las explosiones pueden.",
+    "§x§8§E§8§A§9§CSe une con otro tuyo del mismo color."
+   ],
+   "modelo": "minecraft:cofre_seguro_rosa",
+   "custom": true,
+   "textura": "assets/uploads/textura-cofre-seguro-rosa-qp.png"
+  },
+  "varita_cuy": {
+   "material": "stick",
+   "nombre": "§x§B§9§7§A§4§7Varita de Cuy",
+   "lore": [
+    "§7Te transforma en §x§B§9§7§A§4§7Cuy",
+    "§7Variante: §x§F§3§D§6§F§Fla de siempre",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§7Shift + click derecho: cambiar la variante",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_koala": {
+   "material": "stick",
+   "nombre": "§x§9§E§A§3§A§8Varita de Koala",
+   "lore": [
+    "§7Te transforma en §x§9§E§A§3§A§8Koala",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_creeperfloral": {
+   "material": "stick",
+   "nombre": "§x§E§F§9§4§B§6Varita de Creeper Floral",
+   "lore": [
+    "§7Te transforma en §x§E§F§9§4§B§6Creeper Floral",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_zombiefloral": {
+   "material": "stick",
+   "nombre": "§x§F§F§8§C§C§6Varita de Zombie Floral",
+   "lore": [
+    "§7Te transforma en §x§F§F§8§C§C§6Zombie Floral",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_spiderfloral": {
+   "material": "stick",
+   "nombre": "§x§F§6§C§9§4§5Varita de Spider Floral",
+   "lore": [
+    "§7Te transforma en §x§F§6§C§9§4§5Spider Floral",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_corruptedbee": {
+   "material": "stick",
+   "nombre": "§x§F§F§B§3§D§9Varita de Mini Abeja Floral",
+   "lore": [
+    "§7Te transforma en §x§F§F§B§3§D§9Mini Abeja Floral",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_iceologer": {
+   "material": "stick",
+   "nombre": "§bVarita de Iceologer",
+   "lore": [
+    "§7Te transforma en §bIceologer",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_zombiebloodmoon": {
+   "material": "stick",
+   "nombre": "§x§E§0§5§5§5§5Varita de Zombie BloodMoon",
+   "lore": [
+    "§7Te transforma en §x§E§0§5§5§5§5Zombie BloodMoon",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_esqueletobloodmoon": {
+   "material": "stick",
+   "nombre": "§x§E§0§5§5§5§5Varita de Esqueleto BloodMoon",
+   "lore": [
+    "§7Te transforma en §x§E§0§5§5§5§5Esqueleto BloodMoon",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_aranabloodmoon": {
+   "material": "stick",
+   "nombre": "§x§E§0§5§5§5§5Varita de Araña BloodMoon",
+   "lore": [
+    "§7Te transforma en §x§E§0§5§5§5§5Araña BloodMoon",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_creeperbloodmoon": {
+   "material": "stick",
+   "nombre": "§x§E§0§5§5§5§5Varita de Creeper BloodMoon",
+   "lore": [
+    "§7Te transforma en §x§E§0§5§5§5§5Creeper BloodMoon",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_wardenzombie": {
+   "material": "stick",
+   "nombre": "§x§1§F§7§A§8§6Varita de Warden Zombie",
+   "lore": [
+    "§7Te transforma en §x§1§F§7§A§8§6Warden Zombie",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_infestedskeleton": {
+   "material": "stick",
+   "nombre": "§3Varita de Infested Skeleton",
+   "lore": [
+    "§7Te transforma en §3Infested Skeleton",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_infestedcavespider": {
+   "material": "stick",
+   "nombre": "§3Varita de Infested Cave Spider",
+   "lore": [
+    "§7Te transforma en §3Infested Cave Spider",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_infestedghast": {
+   "material": "stick",
+   "nombre": "§3Varita de Infested Ghast",
+   "lore": [
+    "§7Te transforma en §3Infested Ghast",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_infestedcreeper": {
+   "material": "stick",
+   "nombre": "§3Varita de Infested Creeper",
+   "lore": [
+    "§7Te transforma en §3Infested Creeper",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_creeperpurificador": {
+   "material": "stick",
+   "nombre": "§x§F§7§C§8§4§3Varita de Creeper Purificador",
+   "lore": [
+    "§7Te transforma en §x§F§7§C§8§4§3Creeper Purificador",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_dragonpurificador": {
+   "material": "stick",
+   "nombre": "§x§F§7§C§8§4§3Varita de Dragón Purificador",
+   "lore": [
+    "§7Te transforma en §x§F§7§C§8§4§3Dragón Purificador",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_enderblaze": {
+   "material": "stick",
+   "nombre": "§dVarita de Ender Blaze",
+   "lore": [
+    "§7Te transforma en §dEnder Blaze",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_endercreeper": {
+   "material": "stick",
+   "nombre": "§dVarita de Ender Creeper",
+   "lore": [
+    "§7Te transforma en §dEnder Creeper",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_enderspider": {
+   "material": "stick",
+   "nombre": "§dVarita de Ender Spider",
+   "lore": [
+    "§7Te transforma en §dEnder Spider",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_enderinsect": {
+   "material": "stick",
+   "nombre": "§x§C§5§8§C§F§FVarita de Ender Insect",
+   "lore": [
+    "§7Te transforma en §x§C§5§8§C§F§FEnder Insect",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_zombiehelado": {
+   "material": "stick",
+   "nombre": "§x§A§8§E§6§F§FVarita de Zombie Helado",
+   "lore": [
+    "§7Te transforma en §x§A§8§E§6§F§FZombie Helado",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_guardianblaze": {
+   "material": "stick",
+   "nombre": "§6Varita de Guardian Blaze",
+   "lore": [
+    "§7Te transforma en §6Guardian Blaze",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_guardiancorruptedskeleton": {
+   "material": "stick",
+   "nombre": "§x§C§C§6§6§C§CVarita de Guardian Corrupted Skeleton",
+   "lore": [
+    "§7Te transforma en §x§C§C§6§6§C§CGuardian Corrupted Skeleton",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_corruptedinfernalspider": {
+   "material": "stick",
+   "nombre": "§cVarita de Corrupted Infernal Spider",
+   "lore": [
+    "§7Te transforma en §cCorrupted Infernal Spider",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_ultrawarden": {
+   "material": "stick",
+   "nombre": "§x§2§9§D§F§E§BVarita de Ultra Warden",
+   "lore": [
+    "§7Te transforma en §x§2§9§D§F§E§BUltra Warden",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_infestedwarden": {
+   "material": "stick",
+   "nombre": "§x§2§9§D§F§E§BVarita de Infested Warden",
+   "lore": [
+    "§7Te transforma en §x§2§9§D§F§E§BInfested Warden",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_reyender": {
+   "material": "stick",
+   "nombre": "§x§B§5§5§C§F§FVarita de Rey Ender",
+   "lore": [
+    "§7Te transforma en §x§B§5§5§C§F§FRey Ender",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_centinelaend": {
+   "material": "stick",
+   "nombre": "§x§D§3§6§B§F§FVarita de Centinela del End",
+   "lore": [
+    "§7Te transforma en §x§D§3§6§B§F§FCentinela del End",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_abejafloral": {
+   "material": "stick",
+   "nombre": "§x§F§F§B§3§D§9Varita de Abeja Floral",
+   "lore": [
+    "§7Te transforma en §x§F§F§B§3§D§9Abeja Floral",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_zombie": {
+   "material": "stick",
+   "nombre": "§x§4§F§8§A§3§FVarita de Zombie",
+   "lore": [
+    "§7Te transforma en §x§4§F§8§A§3§FZombie",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_husk": {
+   "material": "stick",
+   "nombre": "§x§B§3§9§A§6§AVarita de Husk",
+   "lore": [
+    "§7Te transforma en §x§B§3§9§A§6§AHusk",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_drowned": {
+   "material": "stick",
+   "nombre": "§x§3§E§8§C§8§CVarita de Ahogado",
+   "lore": [
+    "§7Te transforma en §x§3§E§8§C§8§CAhogado",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_skeleton": {
+   "material": "stick",
+   "nombre": "§x§C§7§C§7§C§7Varita de Esqueleto",
+   "lore": [
+    "§7Te transforma en §x§C§7§C§7§C§7Esqueleto",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_stray": {
+   "material": "stick",
+   "nombre": "§x§9§C§C§3§C§9Varita de Esqueleto Glacial",
+   "lore": [
+    "§7Te transforma en §x§9§C§C§3§C§9Esqueleto Glacial",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_bogged": {
+   "material": "stick",
+   "nombre": "§x§7§D§8§C§4§AVarita de Esqueleto Pantanoso",
+   "lore": [
+    "§7Te transforma en §x§7§D§8§C§4§AEsqueleto Pantanoso",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_wither_skeleton": {
+   "material": "stick",
+   "nombre": "§x§8§8§8§8§8§8Varita de Esqueleto Wither",
+   "lore": [
+    "§7Te transforma en §x§8§8§8§8§8§8Esqueleto Wither",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_creeper": {
+   "material": "stick",
+   "nombre": "§x§3§F§B§3§3§FVarita de Creeper",
+   "lore": [
+    "§7Te transforma en §x§3§F§B§3§3§FCreeper",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_spider": {
+   "material": "stick",
+   "nombre": "§x§9§2§8§9§8§2Varita de Araña",
+   "lore": [
+    "§7Te transforma en §x§9§2§8§9§8§2Araña",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_cave_spider": {
+   "material": "stick",
+   "nombre": "§x§1§F§5§B§6§6Varita de Araña de Cueva",
+   "lore": [
+    "§7Te transforma en §x§1§F§5§B§6§6Araña de Cueva",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_enderman": {
+   "material": "stick",
+   "nombre": "§x§7§F§7§8§8§7Varita de Enderman",
+   "lore": [
+    "§7Te transforma en §x§7§F§7§8§8§7Enderman",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_endermite": {
+   "material": "stick",
+   "nombre": "§x§9§C§8§8§A§EVarita de Endermite",
+   "lore": [
+    "§7Te transforma en §x§9§C§8§8§A§EEndermite",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_silverfish": {
+   "material": "stick",
+   "nombre": "§x§8§C§8§C§8§CVarita de Lepisma",
+   "lore": [
+    "§7Te transforma en §x§8§C§8§C§8§CLepisma",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_slime": {
+   "material": "stick",
+   "nombre": "§x§6§B§C§2§4§AVarita de Slime",
+   "lore": [
+    "§7Te transforma en §x§6§B§C§2§4§ASlime",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_magma_cube": {
+   "material": "stick",
+   "nombre": "§x§B§A§7§F§7§2Varita de Cubo de Magma",
+   "lore": [
+    "§7Te transforma en §x§B§A§7§F§7§2Cubo de Magma",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_blaze": {
+   "material": "stick",
+   "nombre": "§x§F§2§A§9§1§FVarita de Blaze",
+   "lore": [
+    "§7Te transforma en §x§F§2§A§9§1§FBlaze",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_ghast": {
+   "material": "stick",
+   "nombre": "§x§F§0§F§0§F§0Varita de Ghast",
+   "lore": [
+    "§7Te transforma en §x§F§0§F§0§F§0Ghast",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_witch": {
+   "material": "stick",
+   "nombre": "§x§9§C§7§F§A§8Varita de Bruja",
+   "lore": [
+    "§7Te transforma en §x§9§C§7§F§A§8Bruja",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_pillager": {
+   "material": "stick",
+   "nombre": "§x§5§A§5§F§6§6Varita de Saqueador",
+   "lore": [
+    "§7Te transforma en §x§5§A§5§F§6§6Saqueador",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_vindicator": {
+   "material": "stick",
+   "nombre": "§x§6§A§6§F§7§5Varita de Vindicador",
+   "lore": [
+    "§7Te transforma en §x§6§A§6§F§7§5Vindicador",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_evoker": {
+   "material": "stick",
+   "nombre": "§x§4§A§4§E§5§4Varita de Invocador",
+   "lore": [
+    "§7Te transforma en §x§4§A§4§E§5§4Invocador",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_ravager": {
+   "material": "stick",
+   "nombre": "§x§5§B§5§E§5§7Varita de Devastador",
+   "lore": [
+    "§7Te transforma en §x§5§B§5§E§5§7Devastador",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_piglin": {
+   "material": "stick",
+   "nombre": "§x§E§3§9§C§7§BVarita de Piglin",
+   "lore": [
+    "§7Te transforma en §x§E§3§9§C§7§BPiglin",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_piglin_brute": {
+   "material": "stick",
+   "nombre": "§x§C§9§8§7§5§FVarita de Piglin Bruto",
+   "lore": [
+    "§7Te transforma en §x§C§9§8§7§5§FPiglin Bruto",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_zombified_piglin": {
+   "material": "stick",
+   "nombre": "§x§D§8§8§A§8§AVarita de Piglin Zombificado",
+   "lore": [
+    "§7Te transforma en §x§D§8§8§A§8§APiglin Zombificado",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_hoglin": {
+   "material": "stick",
+   "nombre": "§x§B§8§7§A§5§BVarita de Hoglin",
+   "lore": [
+    "§7Te transforma en §x§B§8§7§A§5§BHoglin",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_zoglin": {
+   "material": "stick",
+   "nombre": "§x§C§9§8§C§8§CVarita de Zoglin",
+   "lore": [
+    "§7Te transforma en §x§C§9§8§C§8§CZoglin",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_phantom": {
+   "material": "stick",
+   "nombre": "§x§4§A§5§A§8§CVarita de Phantom",
+   "lore": [
+    "§7Te transforma en §x§4§A§5§A§8§CPhantom",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_vex": {
+   "material": "stick",
+   "nombre": "§x§9§D§B§3§C§7Varita de Vex",
+   "lore": [
+    "§7Te transforma en §x§9§D§B§3§C§7Vex",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_guardian": {
+   "material": "stick",
+   "nombre": "§x§5§F§A§8§9§AVarita de Guardián",
+   "lore": [
+    "§7Te transforma en §x§5§F§A§8§9§AGuardián",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_breeze": {
+   "material": "stick",
+   "nombre": "§x§9§F§A§8§F§5Varita de Breeze",
+   "lore": [
+    "§7Te transforma en §x§9§F§A§8§F§5Breeze",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_creaking": {
+   "material": "stick",
+   "nombre": "§x§5§E§5§1§4§8Varita de Crujidor",
+   "lore": [
+    "§7Te transforma en §x§5§E§5§1§4§8Crujidor",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_cow": {
+   "material": "stick",
+   "nombre": "§x§9§2§8§8§7§FVarita de Vaca",
+   "lore": [
+    "§7Te transforma en §x§9§2§8§8§7§FVaca",
+    "§7Variante: §x§F§3§D§6§F§Fla de siempre",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§7Shift + click derecho: cambiar la variante",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_mooshroom": {
+   "material": "stick",
+   "nombre": "§x§D§1§7§C§7§CVarita de Champiñaca",
+   "lore": [
+    "§7Te transforma en §x§D§1§7§C§7§CChampiñaca",
+    "§7Variante: §x§F§3§D§6§F§Fla de siempre",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§7Shift + click derecho: cambiar la variante",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_pig": {
+   "material": "stick",
+   "nombre": "§x§F§0§A§0§A§0Varita de Chancho",
+   "lore": [
+    "§7Te transforma en §x§F§0§A§0§A§0Chancho",
+    "§7Variante: §x§F§3§D§6§F§Fla de siempre",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§7Shift + click derecho: cambiar la variante",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_sheep": {
+   "material": "stick",
+   "nombre": "§x§E§8§E§8§E§8Varita de Oveja",
+   "lore": [
+    "§7Te transforma en §x§E§8§E§8§E§8Oveja",
+    "§7Variante: §x§F§3§D§6§F§Fla de siempre",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§7Shift + click derecho: cambiar la variante",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_chicken": {
+   "material": "stick",
+   "nombre": "§x§F§2§F§2§F§2Varita de Gallina",
+   "lore": [
+    "§7Te transforma en §x§F§2§F§2§F§2Gallina",
+    "§7Variante: §x§F§3§D§6§F§Fla de siempre",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§7Shift + click derecho: cambiar la variante",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_rabbit": {
+   "material": "stick",
+   "nombre": "§x§A§8§8§A§6§AVarita de Conejo",
+   "lore": [
+    "§7Te transforma en §x§A§8§8§A§6§AConejo",
+    "§7Variante: §x§F§3§D§6§F§Fla de siempre",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§7Shift + click derecho: cambiar la variante",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_horse": {
+   "material": "stick",
+   "nombre": "§x§8§C§5§A§2§EVarita de Caballo",
+   "lore": [
+    "§7Te transforma en §x§8§C§5§A§2§ECaballo",
+    "§7Variante: §x§F§3§D§6§F§Fla de siempre",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§7Shift + click derecho: cambiar la variante",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_donkey": {
+   "material": "stick",
+   "nombre": "§x§7§A§6§A§5§AVarita de Burro",
+   "lore": [
+    "§7Te transforma en §x§7§A§6§A§5§ABurro",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_mule": {
+   "material": "stick",
+   "nombre": "§x§9§C§8§8§7§FVarita de Mula",
+   "lore": [
+    "§7Te transforma en §x§9§C§8§8§7§FMula",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_llama": {
+   "material": "stick",
+   "nombre": "§x§D§9§C§9§A§8Varita de Llama",
+   "lore": [
+    "§7Te transforma en §x§D§9§C§9§A§8Llama",
+    "§7Variante: §x§F§3§D§6§F§Fla de siempre",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§7Shift + click derecho: cambiar la variante",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_goat": {
+   "material": "stick",
+   "nombre": "§x§D§9§D§3§C§7Varita de Cabra",
+   "lore": [
+    "§7Te transforma en §x§D§9§D§3§C§7Cabra",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_fox": {
+   "material": "stick",
+   "nombre": "§x§E§0§7§A§2§EVarita de Zorro",
+   "lore": [
+    "§7Te transforma en §x§E§0§7§A§2§EZorro",
+    "§7Variante: §x§F§3§D§6§F§Fla de siempre",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§7Shift + click derecho: cambiar la variante",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_wolf": {
+   "material": "stick",
+   "nombre": "§x§D§9§D§9§D§9Varita de Lobo",
+   "lore": [
+    "§7Te transforma en §x§D§9§D§9§D§9Lobo",
+    "§7Variante: §x§F§3§D§6§F§Fla de siempre",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§7Shift + click derecho: cambiar la variante",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_cat": {
+   "material": "stick",
+   "nombre": "§x§C§9§9§A§5§AVarita de Gato",
+   "lore": [
+    "§7Te transforma en §x§C§9§9§A§5§AGato",
+    "§7Variante: §x§F§3§D§6§F§Fla de siempre",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§7Shift + click derecho: cambiar la variante",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_ocelot": {
+   "material": "stick",
+   "nombre": "§x§E§0§C§0§6§0Varita de Ocelote",
+   "lore": [
+    "§7Te transforma en §x§E§0§C§0§6§0Ocelote",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_panda": {
+   "material": "stick",
+   "nombre": "§x§F§2§F§2§F§2Varita de Panda",
+   "lore": [
+    "§7Te transforma en §x§F§2§F§2§F§2Panda",
+    "§7Variante: §x§F§3§D§6§F§Fla de siempre",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§7Shift + click derecho: cambiar la variante",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_polar_bear": {
+   "material": "stick",
+   "nombre": "§x§F§0§F§0§E§8Varita de Oso Polar",
+   "lore": [
+    "§7Te transforma en §x§F§0§F§0§E§8Oso Polar",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_bee": {
+   "material": "stick",
+   "nombre": "§x§F§2§C§2§1§FVarita de Abeja",
+   "lore": [
+    "§7Te transforma en §x§F§2§C§2§1§FAbeja",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_parrot": {
+   "material": "stick",
+   "nombre": "§x§E§0§2§A§2§AVarita de Loro",
+   "lore": [
+    "§7Te transforma en §x§E§0§2§A§2§ALoro",
+    "§7Variante: §x§F§3§D§6§F§Fla de siempre",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§7Shift + click derecho: cambiar la variante",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_bat": {
+   "material": "stick",
+   "nombre": "§x§9§2§8§8§7§FVarita de Murciélago",
+   "lore": [
+    "§7Te transforma en §x§9§2§8§8§7§FMurciélago",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_axolotl": {
+   "material": "stick",
+   "nombre": "§x§F§5§A§3§C§7Varita de Ajolote",
+   "lore": [
+    "§7Te transforma en §x§F§5§A§3§C§7Ajolote",
+    "§7Variante: §x§F§3§D§6§F§Fla de siempre",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§7Shift + click derecho: cambiar la variante",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_frog": {
+   "material": "stick",
+   "nombre": "§x§C§7§7§A§3§AVarita de Rana",
+   "lore": [
+    "§7Te transforma en §x§C§7§7§A§3§ARana",
+    "§7Variante: §x§F§3§D§6§F§Fla de siempre",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§7Shift + click derecho: cambiar la variante",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_turtle": {
+   "material": "stick",
+   "nombre": "§x§3§F§A§3§4§AVarita de Tortuga",
+   "lore": [
+    "§7Te transforma en §x§3§F§A§3§4§ATortuga",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_villager": {
+   "material": "stick",
+   "nombre": "§x§8§C§6§A§4§AVarita de Aldeano",
+   "lore": [
+    "§7Te transforma en §x§8§C§6§A§4§AAldeano",
+    "§7Variante: §x§F§3§D§6§F§Fla de siempre",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§7Shift + click derecho: cambiar la variante",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_wandering_trader": {
+   "material": "stick",
+   "nombre": "§x§3§A§5§A§9§AVarita de Vendedor Ambulante",
+   "lore": [
+    "§7Te transforma en §x§3§A§5§A§9§AVendedor Ambulante",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_iron_golem": {
+   "material": "stick",
+   "nombre": "§x§D§9§D§3§C§7Varita de Gólem de Hierro",
+   "lore": [
+    "§7Te transforma en §x§D§9§D§3§C§7Gólem de Hierro",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_snow_golem": {
+   "material": "stick",
+   "nombre": "§x§F§5§F§5§F§5Varita de Gólem de Nieve",
+   "lore": [
+    "§7Te transforma en §x§F§5§F§5§F§5Gólem de Nieve",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_copper_golem": {
+   "material": "stick",
+   "nombre": "§x§C§7§7§0§3§FVarita de Gólem de Cobre",
+   "lore": [
+    "§7Te transforma en §x§C§7§7§0§3§FGólem de Cobre",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_dolphin": {
+   "material": "stick",
+   "nombre": "§x§6§A§8§C§A§8Varita de Delfín",
+   "lore": [
+    "§7Te transforma en §x§6§A§8§C§A§8Delfín",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_squid": {
+   "material": "stick",
+   "nombre": "§x§3§A§4§A§6§AVarita de Calamar",
+   "lore": [
+    "§7Te transforma en §x§3§A§4§A§6§ACalamar",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_glow_squid": {
+   "material": "stick",
+   "nombre": "§x§2§A§B§3§A§3Varita de Calamar Brillante",
+   "lore": [
+    "§7Te transforma en §x§2§A§B§3§A§3Calamar Brillante",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_cod": {
+   "material": "stick",
+   "nombre": "§x§C§9§A§8§7§AVarita de Bacalao",
+   "lore": [
+    "§7Te transforma en §x§C§9§A§8§7§ABacalao",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_salmon": {
+   "material": "stick",
+   "nombre": "§x§A§3§3§A§2§AVarita de Salmón",
+   "lore": [
+    "§7Te transforma en §x§A§3§3§A§2§ASalmón",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_tropical_fish": {
+   "material": "stick",
+   "nombre": "§x§F§2§8§A§2§AVarita de Pez Tropical",
+   "lore": [
+    "§7Te transforma en §x§F§2§8§A§2§APez Tropical",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_pufferfish": {
+   "material": "stick",
+   "nombre": "§x§F§2§C§2§1§FVarita de Pez Globo",
+   "lore": [
+    "§7Te transforma en §x§F§2§C§2§1§FPez Globo",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_armadillo": {
+   "material": "stick",
+   "nombre": "§x§A§8§7§A§6§AVarita de Armadillo",
+   "lore": [
+    "§7Te transforma en §x§A§8§7§A§6§AArmadillo",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_sniffer": {
+   "material": "stick",
+   "nombre": "§x§8§C§3§A§2§AVarita de Sniffer",
+   "lore": [
+    "§7Te transforma en §x§8§C§3§A§2§ASniffer",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_camel": {
+   "material": "stick",
+   "nombre": "§x§D§9§A§8§6§6Varita de Camello",
+   "lore": [
+    "§7Te transforma en §x§D§9§A§8§6§6Camello",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_allay": {
+   "material": "stick",
+   "nombre": "§x§4§A§C§7§F§2Varita de Allay",
+   "lore": [
+    "§7Te transforma en §x§4§A§C§7§F§2Allay",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_strider": {
+   "material": "stick",
+   "nombre": "§x§A§3§3§A§3§AVarita de Strider",
+   "lore": [
+    "§7Te transforma en §x§A§3§3§A§3§AStrider",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_happy_ghast": {
+   "material": "stick",
+   "nombre": "§x§F§2§F§2§F§2Varita de Ghast Feliz",
+   "lore": [
+    "§7Te transforma en §x§F§2§F§2§F§2Ghast Feliz",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_wither": {
+   "material": "stick",
+   "nombre": "§x§5§A§5§A§5§AVarita de Wither",
+   "lore": [
+    "§7Te transforma en §x§5§A§5§A§5§AWither",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_ender_dragon": {
+   "material": "stick",
+   "nombre": "§x§B§4§4§B§E§1Varita de Dragón del End",
+   "lore": [
+    "§7Te transforma en §x§B§4§4§B§E§1Dragón del End",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
+  },
+  "varita_warden": {
+   "material": "stick",
+   "nombre": "§x§0§F§6§B§7§3Varita de Warden",
+   "lore": [
+    "§7Te transforma en §x§0§F§6§B§7§3Warden",
+    "",
+    "§7Click derecho: transformarte",
+    "§7Click derecho otra vez: volver a tu forma",
+    "§8(o /transformar quitar)",
+    "",
+    "§x§D§8§B§E§E§9Usos: 32/32"
+   ],
+   "brillo": true,
+   "modelo": "minecraft:varita_transformacion",
+   "maxStack": 1,
+   "custom": true,
+   "textura": "assets/uploads/textura-varita-transformacion-qp.png"
   }
  },
  "misiones": [
@@ -15865,7 +21979,7 @@
    "donde": "Islas de afuera del End",
    "texto": "Sus bolas de fuego explotan al pegar (sin romper bloques) y se tepea al recibir daño o cada cierto tiempo.",
    "huevo": "blaze_spawn_egg",
-   "imagen": "",
+   "imagen": "assets/uploads/mob-enderblaze-end29.webp",
    "oculto": false,
    "soloWeb": false
   },
@@ -15878,7 +21992,7 @@
    "donde": "Islas de afuera del End",
    "texto": "Cargado, invisible y con Velocidad I. Explota como un creeper cargado normal: con armadura de Warden no mata de un golpe.",
    "huevo": "creeper_spawn_egg",
-   "imagen": "",
+   "imagen": "assets/uploads/mob-endercreeper-end29.webp",
    "oculto": false,
    "soloWeb": false
   },
@@ -15891,7 +22005,7 @@
    "donde": "Islas de afuera del End",
    "texto": "Velocidad I, el triple de daño de una araña y un proyectil morado que te tepea a 15 bloques de ella.",
    "huevo": "spider_spawn_egg",
-   "imagen": "",
+   "imagen": "assets/uploads/mob-enderspider-end29.webp",
    "oculto": false,
    "soloWeb": false
   },
@@ -15904,7 +22018,7 @@
    "donde": "Bosque Prismático",
    "texto": "Endermite grande que los Enderman no atacan. Escupe proyectiles que dan Veneno II y dejan una nube de esporas 30 segundos. Suelta Fragmento Astral (10%).",
    "huevo": "endermite_spawn_egg",
-   "imagen": "",
+   "imagen": "assets/uploads/mob-enderinsect-end29.webp",
    "oculto": false,
    "soloWeb": false
   },
@@ -15917,7 +22031,7 @@
    "donde": "Santuarios del Páramo Marchito",
    "texto": "Sus balas pegan el doble y dan Wither II y Ceguera; cada 10 a 14 segundos tira una ráfaga de 6 balas. Suelta 1 o 2 Esencias Marchitas y Fragmento Astral (25%).",
    "huevo": "shulker_spawn_egg",
-   "imagen": "",
+   "imagen": "assets/uploads/mob-shulkernegro-end29.webp",
    "oculto": false,
    "soloWeb": false
   },
@@ -15933,6 +22047,39 @@
    "imagen": "assets/uploads/mob-zombiefloral-mvjwdo5iy49.webp",
    "oculto": false,
    "soloWeb": false
+  },
+  {
+   "id": "zombiehelado",
+   "nombre": "Zombie Helado",
+   "color": "#a8e6ff",
+   "etapa": "tres",
+   "vida": "60",
+   "donde": "Picos Helados",
+   "texto": "Cada 3 segundos tira una Bola de Hielo: siempre 1 de daño pero empuja mucho (cuidado con el vacío). Suelta 1 o 2 Bolas de Hielo.",
+   "huevo": "zombie_spawn_egg",
+   "imagen": "assets/uploads/mob-zombiehelado-end29.webp"
+  },
+  {
+   "id": "centinelaend",
+   "nombre": "Centinela del End",
+   "color": "#d36bff",
+   "etapa": "tres",
+   "vida": "1000",
+   "donde": "Uno en cada End City",
+   "texto": "Mini jefe: Ráfaga del Vacío (balas de shulker a todos), Pulso Estelar (onda que empuja y levita), Cadenas del Vacío (te arrastra y te deja a oscuras), Eco Fragmentado (3 ecos que revientan) y, al bajar de la mitad, Grito de la Ciudad: se enfurece y llama a 2 Shulkers Celestes. Suelta 2 Esquirlas del Rey, 2 Fragmentos Astrales y 2 Fragmentos de Púrpur.",
+   "huevo": "enderman_spawn_egg",
+   "imagen": "assets/uploads/mob-centinelaend-end29.webp"
+  },
+  {
+   "id": "shulkerceleste",
+   "nombre": "Shulker Celeste",
+   "color": "#7fe3ff",
+   "etapa": "tres",
+   "vida": "90",
+   "donde": "Solo en las End Cities",
+   "texto": "Sus balas pegan 1,5 veces y dan Lentitud; cada 7 a 10 segundos usa Rayo Prismático, Lluvia de Cristales, Vórtice de Púrpur (te arrastra) o Escarcha (te congela), y si te alejas se tepea cerca tuyo. Suelta el Fragmento de Púrpur (35%), que solo sale en las End Cities.",
+   "huevo": "shulker_spawn_egg",
+   "imagen": "assets/uploads/mob-shulkerceleste-end29.webp"
   }
  ],
  "idioma": {
